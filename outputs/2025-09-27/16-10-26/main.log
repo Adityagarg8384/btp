@@ -1,0 +1,70 @@
+[2025-09-27 16:10:26,822][root][INFO] - Preparing IID dataset for 30 clients with batch size 30 and validation ratio 0.1
+[2025-09-27 16:10:26,822][root][INFO] - Downloading CIFAR-10 dataset
+[2025-09-27 16:10:28,342][root][INFO] - CIFAR-10 dataset downloaded
+[2025-09-27 16:10:28,360][root][INFO] - Preparing data for client 0
+[2025-09-27 16:10:28,361][root][INFO] - Client 0: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,361][root][INFO] - Preparing data for client 1
+[2025-09-27 16:10:28,362][root][INFO] - Client 1: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,362][root][INFO] - Preparing data for client 2
+[2025-09-27 16:10:28,362][root][INFO] - Client 2: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,363][root][INFO] - Preparing data for client 3
+[2025-09-27 16:10:28,363][root][INFO] - Client 3: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,364][root][INFO] - Preparing data for client 4
+[2025-09-27 16:10:28,364][root][INFO] - Client 4: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,365][root][INFO] - Preparing data for client 5
+[2025-09-27 16:10:28,366][root][INFO] - Client 5: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,366][root][INFO] - Preparing data for client 6
+[2025-09-27 16:10:28,367][root][INFO] - Client 6: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,367][root][INFO] - Preparing data for client 7
+[2025-09-27 16:10:28,368][root][INFO] - Client 7: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,369][root][INFO] - Preparing data for client 8
+[2025-09-27 16:10:28,370][root][INFO] - Client 8: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,371][root][INFO] - Preparing data for client 9
+[2025-09-27 16:10:28,372][root][INFO] - Client 9: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,372][root][INFO] - Preparing data for client 10
+[2025-09-27 16:10:28,372][root][INFO] - Client 10: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,373][root][INFO] - Preparing data for client 11
+[2025-09-27 16:10:28,373][root][INFO] - Client 11: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,374][root][INFO] - Preparing data for client 12
+[2025-09-27 16:10:28,374][root][INFO] - Client 12: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,375][root][INFO] - Preparing data for client 13
+[2025-09-27 16:10:28,376][root][INFO] - Client 13: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,376][root][INFO] - Preparing data for client 14
+[2025-09-27 16:10:28,378][root][INFO] - Client 14: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,378][root][INFO] - Preparing data for client 15
+[2025-09-27 16:10:28,379][root][INFO] - Client 15: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,379][root][INFO] - Preparing data for client 16
+[2025-09-27 16:10:28,380][root][INFO] - Client 16: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,380][root][INFO] - Preparing data for client 17
+[2025-09-27 16:10:28,381][root][INFO] - Client 17: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,381][root][INFO] - Preparing data for client 18
+[2025-09-27 16:10:28,382][root][INFO] - Client 18: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,382][root][INFO] - Preparing data for client 19
+[2025-09-27 16:10:28,383][root][INFO] - Client 19: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,383][root][INFO] - Preparing data for client 20
+[2025-09-27 16:10:28,385][root][INFO] - Client 20: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,386][root][INFO] - Preparing data for client 21
+[2025-09-27 16:10:28,389][root][INFO] - Client 21: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,389][root][INFO] - Preparing data for client 22
+[2025-09-27 16:10:28,390][root][INFO] - Client 22: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,390][root][INFO] - Preparing data for client 23
+[2025-09-27 16:10:28,391][root][INFO] - Client 23: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,391][root][INFO] - Preparing data for client 24
+[2025-09-27 16:10:28,392][root][INFO] - Client 24: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,392][root][INFO] - Preparing data for client 25
+[2025-09-27 16:10:28,395][root][INFO] - Client 25: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,395][root][INFO] - Preparing data for client 26
+[2025-09-27 16:10:28,398][root][INFO] - Client 26: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,398][root][INFO] - Preparing data for client 27
+[2025-09-27 16:10:28,399][root][INFO] - Client 27: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,399][root][INFO] - Preparing data for client 28
+[2025-09-27 16:10:28,401][root][INFO] - Client 28: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,401][root][INFO] - Preparing data for client 29
+[2025-09-27 16:10:28,404][root][INFO] - Client 29: 1494 training samples, 166 validation samples
+[2025-09-27 16:10:28,406][root][INFO] - Test dataset prepared
+[2025-09-27 16:10:28,414][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 16:10:28,428][root][INFO] - Model parameters set
+[2025-09-27 16:10:28,429][root][INFO] - Model parameters set
+[2025-09-27 16:10:28,429][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 16:10:28,913][root][INFO] - Finished training
+[2025-09-27 16:10:28,916][root][INFO] - FlowerClient initialized with device cpu

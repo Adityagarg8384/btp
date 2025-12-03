@@ -1,0 +1,21 @@
+num_rounds: 5 # number of FL rounds in the experiment
+num_clients: 100 # number of total clients available
+batch_size: 20 # batch size to use by clients during training
+num_classes: 10 # number of classes in our dataset (MNIST)
+num_clients_per_round_fit: 10 # number of clients to involve in each fit round
+num_clients_per_round_eval: 10 # number of clients to involve in each evaluate round
+config_fit: # config that each client will receive when they are sampled
+  lr: 0.01 # learning rate to use by the clients
+  momentum: 0.9 # momentum used by SGD optimizer on the client side
+  local_epochs: 1 # number of training epochs each client does in a fit() round
+
+model:
+  _target_: model.SmallCNN  # Updated to point to the SmallCNN class
+  num_classes: ${num_classes}
+
+initial_parameters:
+  _target_: model.models_to_parameters  # Ensure correct path for models_to_parameters
+  model: ${model}
+
+defaults:
+  - strategy: fedadam

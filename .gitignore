@@ -1,0 +1,5 @@
+venv/
+traindata/
+testdata/
+valdata/
+data/

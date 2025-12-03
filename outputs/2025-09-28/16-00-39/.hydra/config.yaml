@@ -1,0 +1,32 @@
+strategy:
+  _target_: flwr.server.strategy.FedAdam
+  fraction_fit: 1.0e-05
+  min_fit_clients: 2
+  fraction_evaluate: 1.0e-05
+  min_evaluate_clients: 2
+  min_available_clients: 10
+  on_fit_config_fn:
+    _target_: server.get_on_fit_config
+    config: ${config_fit}
+  eta: 0.2
+  eta_l: 0.01
+  tau: 0.1
+  initial_parameters:
+    _target_: model.models_to_parameters
+    model: ${model}
+num_rounds: 5
+num_clients: 100
+batch_size: 20
+num_classes: 10
+num_clients_per_round_fit: 10
+num_clients_per_round_eval: 10
+config_fit:
+  lr: 0.01
+  momentum: 0.9
+  local_epochs: 1
+model:
+  _target_: model.SmallCNN
+  num_classes: ${num_classes}
+initial_parameters:
+  _target_: model.models_to_parameters
+  model: ${model}
