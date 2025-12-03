@@ -1,0 +1,373 @@
+[2025-09-29 10:50:42,712][root][INFO] - Preparing IID dataset for 10 clients with batch size 10 and validation ratio 0.1
+[2025-09-29 10:50:42,713][root][INFO] - Downloading CIFAR-10 dataset
+[2025-09-29 10:50:44,669][root][INFO] - CIFAR-10 dataset downloaded
+[2025-09-29 10:50:44,693][root][INFO] - Preparing data for client 0
+[2025-09-29 10:50:44,695][root][INFO] - Client 0: 4500 training samples, 500 validation samples
+[2025-09-29 10:50:44,695][root][INFO] - Preparing data for client 1
+[2025-09-29 10:50:44,696][root][INFO] - Client 1: 4500 training samples, 500 validation samples
+[2025-09-29 10:50:44,696][root][INFO] - Preparing data for client 2
+[2025-09-29 10:50:44,698][root][INFO] - Client 2: 4500 training samples, 500 validation samples
+[2025-09-29 10:50:44,704][root][INFO] - Preparing data for client 3
+[2025-09-29 10:50:44,707][root][INFO] - Client 3: 4500 training samples, 500 validation samples
+[2025-09-29 10:50:44,708][root][INFO] - Preparing data for client 4
+[2025-09-29 10:50:44,710][root][INFO] - Client 4: 4500 training samples, 500 validation samples
+[2025-09-29 10:50:44,711][root][INFO] - Preparing data for client 5
+[2025-09-29 10:50:44,714][root][INFO] - Client 5: 4500 training samples, 500 validation samples
+[2025-09-29 10:50:44,714][root][INFO] - Preparing data for client 6
+[2025-09-29 10:50:44,717][root][INFO] - Client 6: 4500 training samples, 500 validation samples
+[2025-09-29 10:50:44,717][root][INFO] - Preparing data for client 7
+[2025-09-29 10:50:44,719][root][INFO] - Client 7: 4500 training samples, 500 validation samples
+[2025-09-29 10:50:44,719][root][INFO] - Preparing data for client 8
+[2025-09-29 10:50:44,723][root][INFO] - Client 8: 4500 training samples, 500 validation samples
+[2025-09-29 10:50:44,724][root][INFO] - Preparing data for client 9
+[2025-09-29 10:50:44,727][root][INFO] - Client 9: 4500 training samples, 500 validation samples
+[2025-09-29 10:50:44,728][root][INFO] - Test dataset prepared
+[2025-09-29 10:50:45,491][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-29 10:50:45,494][root][INFO] - Model parameters set
+[2025-09-29 10:50:45,496][root][INFO] - Model parameters set
+[2025-09-29 10:50:45,496][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-29 10:50:46,518][root][INFO] - [Epoch 1, Batch 100] loss: 2.264
+[2025-09-29 10:50:47,259][root][INFO] - [Epoch 1, Batch 200] loss: 2.082
+[2025-09-29 10:50:47,985][root][INFO] - [Epoch 1, Batch 300] loss: 2.026
+[2025-09-29 10:50:48,699][root][INFO] - [Epoch 1, Batch 400] loss: 1.958
+[2025-09-29 10:50:49,787][root][INFO] - [Epoch 2, Batch 100] loss: 1.747
+[2025-09-29 10:50:50,504][root][INFO] - [Epoch 2, Batch 200] loss: 1.781
+[2025-09-29 10:50:51,212][root][INFO] - [Epoch 2, Batch 300] loss: 1.724
+[2025-09-29 10:50:51,931][root][INFO] - [Epoch 2, Batch 400] loss: 1.739
+[2025-09-29 10:50:53,058][root][INFO] - [Epoch 3, Batch 100] loss: 1.601
+[2025-09-29 10:50:53,828][root][INFO] - [Epoch 3, Batch 200] loss: 1.601
+[2025-09-29 10:50:54,585][root][INFO] - [Epoch 3, Batch 300] loss: 1.612
+[2025-09-29 10:50:55,346][root][INFO] - [Epoch 3, Batch 400] loss: 1.555
+[2025-09-29 10:50:56,483][root][INFO] - [Epoch 4, Batch 100] loss: 1.470
+[2025-09-29 10:50:57,250][root][INFO] - [Epoch 4, Batch 200] loss: 1.482
+[2025-09-29 10:50:58,073][root][INFO] - [Epoch 4, Batch 300] loss: 1.454
+[2025-09-29 10:50:58,829][root][INFO] - [Epoch 4, Batch 400] loss: 1.504
+[2025-09-29 10:50:59,963][root][INFO] - [Epoch 5, Batch 100] loss: 1.365
+[2025-09-29 10:51:00,719][root][INFO] - [Epoch 5, Batch 200] loss: 1.395
+[2025-09-29 10:51:01,475][root][INFO] - [Epoch 5, Batch 300] loss: 1.416
+[2025-09-29 10:51:02,237][root][INFO] - [Epoch 5, Batch 400] loss: 1.316
+[2025-09-29 10:51:02,626][root][INFO] - Finished training
+[2025-09-29 10:51:02,641][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-29 10:51:02,644][root][INFO] - Model parameters set
+[2025-09-29 10:51:02,646][root][INFO] - Model parameters set
+[2025-09-29 10:51:02,647][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-29 10:51:03,408][root][INFO] - [Epoch 1, Batch 100] loss: 2.245
+[2025-09-29 10:51:04,189][root][INFO] - [Epoch 1, Batch 200] loss: 2.099
+[2025-09-29 10:51:04,943][root][INFO] - [Epoch 1, Batch 300] loss: 2.005
+[2025-09-29 10:51:05,707][root][INFO] - [Epoch 1, Batch 400] loss: 1.938
+[2025-09-29 10:51:06,843][root][INFO] - [Epoch 2, Batch 100] loss: 1.764
+[2025-09-29 10:51:07,603][root][INFO] - [Epoch 2, Batch 200] loss: 1.751
+[2025-09-29 10:51:08,367][root][INFO] - [Epoch 2, Batch 300] loss: 1.702
+[2025-09-29 10:51:09,128][root][INFO] - [Epoch 2, Batch 400] loss: 1.723
+[2025-09-29 10:51:10,270][root][INFO] - [Epoch 3, Batch 100] loss: 1.567
+[2025-09-29 10:51:11,029][root][INFO] - [Epoch 3, Batch 200] loss: 1.613
+[2025-09-29 10:51:11,794][root][INFO] - [Epoch 3, Batch 300] loss: 1.558
+[2025-09-29 10:51:12,558][root][INFO] - [Epoch 3, Batch 400] loss: 1.491
+[2025-09-29 10:51:13,699][root][INFO] - [Epoch 4, Batch 100] loss: 1.389
+[2025-09-29 10:51:14,456][root][INFO] - [Epoch 4, Batch 200] loss: 1.407
+[2025-09-29 10:51:15,220][root][INFO] - [Epoch 4, Batch 300] loss: 1.474
+[2025-09-29 10:51:15,977][root][INFO] - [Epoch 4, Batch 400] loss: 1.441
+[2025-09-29 10:51:17,116][root][INFO] - [Epoch 5, Batch 100] loss: 1.307
+[2025-09-29 10:51:17,878][root][INFO] - [Epoch 5, Batch 200] loss: 1.317
+[2025-09-29 10:51:18,636][root][INFO] - [Epoch 5, Batch 300] loss: 1.351
+[2025-09-29 10:51:19,406][root][INFO] - [Epoch 5, Batch 400] loss: 1.368
+[2025-09-29 10:51:19,790][root][INFO] - Finished training
+[2025-09-29 10:51:19,800][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-29 10:51:19,802][root][INFO] - Model parameters set
+[2025-09-29 10:51:19,805][root][INFO] - Model parameters set
+[2025-09-29 10:51:19,806][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-29 10:51:20,565][root][INFO] - [Epoch 1, Batch 100] loss: 2.255
+[2025-09-29 10:51:21,324][root][INFO] - [Epoch 1, Batch 200] loss: 2.083
+[2025-09-29 10:51:22,092][root][INFO] - [Epoch 1, Batch 300] loss: 2.005
+[2025-09-29 10:51:22,861][root][INFO] - [Epoch 1, Batch 400] loss: 1.920
+[2025-09-29 10:51:24,024][root][INFO] - [Epoch 2, Batch 100] loss: 1.822
+[2025-09-29 10:51:24,794][root][INFO] - [Epoch 2, Batch 200] loss: 1.735
+[2025-09-29 10:51:25,554][root][INFO] - [Epoch 2, Batch 300] loss: 1.708
+[2025-09-29 10:51:26,365][root][INFO] - [Epoch 2, Batch 400] loss: 1.706
+[2025-09-29 10:51:27,511][root][INFO] - [Epoch 3, Batch 100] loss: 1.521
+[2025-09-29 10:51:28,270][root][INFO] - [Epoch 3, Batch 200] loss: 1.518
+[2025-09-29 10:51:29,039][root][INFO] - [Epoch 3, Batch 300] loss: 1.575
+[2025-09-29 10:51:29,788][root][INFO] - [Epoch 3, Batch 400] loss: 1.591
+[2025-09-29 10:51:30,931][root][INFO] - [Epoch 4, Batch 100] loss: 1.435
+[2025-09-29 10:51:31,684][root][INFO] - [Epoch 4, Batch 200] loss: 1.430
+[2025-09-29 10:51:32,452][root][INFO] - [Epoch 4, Batch 300] loss: 1.480
+[2025-09-29 10:51:33,211][root][INFO] - [Epoch 4, Batch 400] loss: 1.465
+[2025-09-29 10:51:34,355][root][INFO] - [Epoch 5, Batch 100] loss: 1.260
+[2025-09-29 10:51:35,109][root][INFO] - [Epoch 5, Batch 200] loss: 1.293
+[2025-09-29 10:51:35,873][root][INFO] - [Epoch 5, Batch 300] loss: 1.380
+[2025-09-29 10:51:36,632][root][INFO] - [Epoch 5, Batch 400] loss: 1.376
+[2025-09-29 10:51:37,012][root][INFO] - Finished training
+[2025-09-29 10:51:37,022][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-29 10:51:37,025][root][INFO] - Model parameters set
+[2025-09-29 10:51:37,027][root][INFO] - Model parameters set
+[2025-09-29 10:51:37,028][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-29 10:51:37,794][root][INFO] - [Epoch 1, Batch 100] loss: 2.253
+[2025-09-29 10:51:38,563][root][INFO] - [Epoch 1, Batch 200] loss: 2.078
+[2025-09-29 10:51:39,328][root][INFO] - [Epoch 1, Batch 300] loss: 2.029
+[2025-09-29 10:51:40,088][root][INFO] - [Epoch 1, Batch 400] loss: 1.917
+[2025-09-29 10:51:41,235][root][INFO] - [Epoch 2, Batch 100] loss: 1.822
+[2025-09-29 10:51:42,000][root][INFO] - [Epoch 2, Batch 200] loss: 1.823
+[2025-09-29 10:51:42,762][root][INFO] - [Epoch 2, Batch 300] loss: 1.768
+[2025-09-29 10:51:43,515][root][INFO] - [Epoch 2, Batch 400] loss: 1.730
+[2025-09-29 10:51:44,683][root][INFO] - [Epoch 3, Batch 100] loss: 1.540
+[2025-09-29 10:51:45,453][root][INFO] - [Epoch 3, Batch 200] loss: 1.588
+[2025-09-29 10:51:46,223][root][INFO] - [Epoch 3, Batch 300] loss: 1.625
+[2025-09-29 10:51:46,985][root][INFO] - [Epoch 3, Batch 400] loss: 1.624
+[2025-09-29 10:51:48,136][root][INFO] - [Epoch 4, Batch 100] loss: 1.494
+[2025-09-29 10:51:48,903][root][INFO] - [Epoch 4, Batch 200] loss: 1.504
+[2025-09-29 10:51:49,658][root][INFO] - [Epoch 4, Batch 300] loss: 1.504
+[2025-09-29 10:51:50,424][root][INFO] - [Epoch 4, Batch 400] loss: 1.488
+[2025-09-29 10:51:51,583][root][INFO] - [Epoch 5, Batch 100] loss: 1.350
+[2025-09-29 10:51:52,348][root][INFO] - [Epoch 5, Batch 200] loss: 1.359
+[2025-09-29 10:51:53,108][root][INFO] - [Epoch 5, Batch 300] loss: 1.378
+[2025-09-29 10:51:53,858][root][INFO] - [Epoch 5, Batch 400] loss: 1.432
+[2025-09-29 10:51:54,244][root][INFO] - Finished training
+[2025-09-29 10:51:54,253][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-29 10:51:54,257][root][INFO] - Model parameters set
+[2025-09-29 10:51:54,259][root][INFO] - Model parameters set
+[2025-09-29 10:51:54,260][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-29 10:51:55,040][root][INFO] - [Epoch 1, Batch 100] loss: 2.238
+[2025-09-29 10:51:55,804][root][INFO] - [Epoch 1, Batch 200] loss: 2.072
+[2025-09-29 10:51:56,587][root][INFO] - [Epoch 1, Batch 300] loss: 1.981
+[2025-09-29 10:51:57,364][root][INFO] - [Epoch 1, Batch 400] loss: 1.913
+[2025-09-29 10:51:58,511][root][INFO] - [Epoch 2, Batch 100] loss: 1.750
+[2025-09-29 10:51:59,278][root][INFO] - [Epoch 2, Batch 200] loss: 1.790
+[2025-09-29 10:52:00,049][root][INFO] - [Epoch 2, Batch 300] loss: 1.739
+[2025-09-29 10:52:00,817][root][INFO] - [Epoch 2, Batch 400] loss: 1.687
+[2025-09-29 10:52:01,953][root][INFO] - [Epoch 3, Batch 100] loss: 1.549
+[2025-09-29 10:52:02,709][root][INFO] - [Epoch 3, Batch 200] loss: 1.568
+[2025-09-29 10:52:03,470][root][INFO] - [Epoch 3, Batch 300] loss: 1.557
+[2025-09-29 10:52:04,285][root][INFO] - [Epoch 3, Batch 400] loss: 1.569
+[2025-09-29 10:52:05,430][root][INFO] - [Epoch 4, Batch 100] loss: 1.400
+[2025-09-29 10:52:06,201][root][INFO] - [Epoch 4, Batch 200] loss: 1.446
+[2025-09-29 10:52:06,955][root][INFO] - [Epoch 4, Batch 300] loss: 1.499
+[2025-09-29 10:52:07,708][root][INFO] - [Epoch 4, Batch 400] loss: 1.460
+[2025-09-29 10:52:08,855][root][INFO] - [Epoch 5, Batch 100] loss: 1.287
+[2025-09-29 10:52:09,625][root][INFO] - [Epoch 5, Batch 200] loss: 1.307
+[2025-09-29 10:52:10,388][root][INFO] - [Epoch 5, Batch 300] loss: 1.403
+[2025-09-29 10:52:11,144][root][INFO] - [Epoch 5, Batch 400] loss: 1.316
+[2025-09-29 10:52:11,534][root][INFO] - Finished training
+[2025-09-29 10:52:11,544][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-29 10:52:11,545][root][INFO] - Model parameters set
+[2025-09-29 10:52:11,547][root][INFO] - Model parameters set
+[2025-09-29 10:52:11,548][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-29 10:52:12,312][root][INFO] - [Epoch 1, Batch 100] loss: 2.232
+[2025-09-29 10:52:13,076][root][INFO] - [Epoch 1, Batch 200] loss: 2.103
+[2025-09-29 10:52:13,836][root][INFO] - [Epoch 1, Batch 300] loss: 1.993
+[2025-09-29 10:52:14,596][root][INFO] - [Epoch 1, Batch 400] loss: 1.906
+[2025-09-29 10:52:15,754][root][INFO] - [Epoch 2, Batch 100] loss: 1.816
+[2025-09-29 10:52:16,529][root][INFO] - [Epoch 2, Batch 200] loss: 1.859
+[2025-09-29 10:52:17,285][root][INFO] - [Epoch 2, Batch 300] loss: 1.762
+[2025-09-29 10:52:18,048][root][INFO] - [Epoch 2, Batch 400] loss: 1.711
+[2025-09-29 10:52:19,191][root][INFO] - [Epoch 3, Batch 100] loss: 1.589
+[2025-09-29 10:52:19,968][root][INFO] - [Epoch 3, Batch 200] loss: 1.606
+[2025-09-29 10:52:20,733][root][INFO] - [Epoch 3, Batch 300] loss: 1.615
+[2025-09-29 10:52:21,503][root][INFO] - [Epoch 3, Batch 400] loss: 1.624
+[2025-09-29 10:52:22,682][root][INFO] - [Epoch 4, Batch 100] loss: 1.543
+[2025-09-29 10:52:23,444][root][INFO] - [Epoch 4, Batch 200] loss: 1.469
+[2025-09-29 10:52:24,217][root][INFO] - [Epoch 4, Batch 300] loss: 1.456
+[2025-09-29 10:52:24,975][root][INFO] - [Epoch 4, Batch 400] loss: 1.513
+[2025-09-29 10:52:26,120][root][INFO] - [Epoch 5, Batch 100] loss: 1.292
+[2025-09-29 10:52:26,875][root][INFO] - [Epoch 5, Batch 200] loss: 1.355
+[2025-09-29 10:52:27,642][root][INFO] - [Epoch 5, Batch 300] loss: 1.357
+[2025-09-29 10:52:28,398][root][INFO] - [Epoch 5, Batch 400] loss: 1.428
+[2025-09-29 10:52:28,792][root][INFO] - Finished training
+[2025-09-29 10:52:28,802][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-29 10:52:28,807][root][INFO] - Model parameters set
+[2025-09-29 10:52:28,810][root][INFO] - Model parameters set
+[2025-09-29 10:52:28,810][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-29 10:52:29,567][root][INFO] - [Epoch 1, Batch 100] loss: 2.239
+[2025-09-29 10:52:30,338][root][INFO] - [Epoch 1, Batch 200] loss: 2.094
+[2025-09-29 10:52:31,096][root][INFO] - [Epoch 1, Batch 300] loss: 1.996
+[2025-09-29 10:52:31,854][root][INFO] - [Epoch 1, Batch 400] loss: 1.913
+[2025-09-29 10:52:32,994][root][INFO] - [Epoch 2, Batch 100] loss: 1.813
+[2025-09-29 10:52:33,742][root][INFO] - [Epoch 2, Batch 200] loss: 1.708
+[2025-09-29 10:52:34,515][root][INFO] - [Epoch 2, Batch 300] loss: 1.755
+[2025-09-29 10:52:35,270][root][INFO] - [Epoch 2, Batch 400] loss: 1.676
+[2025-09-29 10:52:36,412][root][INFO] - [Epoch 3, Batch 100] loss: 1.533
+[2025-09-29 10:52:37,245][root][INFO] - [Epoch 3, Batch 200] loss: 1.525
+[2025-09-29 10:52:38,176][root][INFO] - [Epoch 3, Batch 300] loss: 1.489
+[2025-09-29 10:52:39,674][root][INFO] - [Epoch 3, Batch 400] loss: 1.589
+[2025-09-29 18:38:01,229][root][INFO] - [Epoch 4, Batch 100] loss: 1.399
+[2025-09-29 18:38:03,067][root][INFO] - [Epoch 4, Batch 200] loss: 1.430
+[2025-09-29 18:38:05,144][root][INFO] - [Epoch 4, Batch 300] loss: 1.445
+[2025-09-29 18:38:06,904][root][INFO] - [Epoch 4, Batch 400] loss: 1.453
+[2025-09-29 18:38:08,858][root][INFO] - [Epoch 5, Batch 100] loss: 1.255
+[2025-09-29 18:38:10,268][root][INFO] - [Epoch 5, Batch 200] loss: 1.307
+[2025-09-29 18:38:11,536][root][INFO] - [Epoch 5, Batch 300] loss: 1.366
+[2025-09-29 18:38:12,873][root][INFO] - [Epoch 5, Batch 400] loss: 1.378
+[2025-09-29 18:38:13,485][root][INFO] - Finished training
+[2025-09-29 18:38:13,502][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-29 18:38:13,506][root][INFO] - Model parameters set
+[2025-09-29 18:38:13,511][root][INFO] - Model parameters set
+[2025-09-29 18:38:13,512][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-29 18:38:14,747][root][INFO] - [Epoch 1, Batch 100] loss: 2.247
+[2025-09-29 18:38:15,945][root][INFO] - [Epoch 1, Batch 200] loss: 2.082
+[2025-09-29 18:38:17,148][root][INFO] - [Epoch 1, Batch 300] loss: 2.009
+[2025-09-29 18:38:18,336][root][INFO] - [Epoch 1, Batch 400] loss: 1.985
+[2025-09-29 18:38:20,079][root][INFO] - [Epoch 2, Batch 100] loss: 1.811
+[2025-09-29 18:38:21,238][root][INFO] - [Epoch 2, Batch 200] loss: 1.800
+[2025-09-29 18:38:22,434][root][INFO] - [Epoch 2, Batch 300] loss: 1.781
+[2025-09-29 18:38:23,562][root][INFO] - [Epoch 2, Batch 400] loss: 1.661
+[2025-09-29 18:38:25,270][root][INFO] - [Epoch 3, Batch 100] loss: 1.663
+[2025-09-29 18:38:26,421][root][INFO] - [Epoch 3, Batch 200] loss: 1.608
+[2025-09-29 18:38:27,550][root][INFO] - [Epoch 3, Batch 300] loss: 1.644
+[2025-09-29 18:38:28,511][root][INFO] - [Epoch 3, Batch 400] loss: 1.590
+[2025-09-29 18:38:30,124][root][INFO] - [Epoch 4, Batch 100] loss: 1.411
+[2025-09-29 18:38:31,086][root][INFO] - [Epoch 4, Batch 200] loss: 1.467
+[2025-09-29 18:38:32,149][root][INFO] - [Epoch 4, Batch 300] loss: 1.548
+[2025-09-29 18:38:33,163][root][INFO] - [Epoch 4, Batch 400] loss: 1.489
+[2025-09-29 18:38:34,527][root][INFO] - [Epoch 5, Batch 100] loss: 1.327
+[2025-09-29 18:38:35,469][root][INFO] - [Epoch 5, Batch 200] loss: 1.358
+[2025-09-29 18:38:36,399][root][INFO] - [Epoch 5, Batch 300] loss: 1.434
+[2025-09-29 18:38:37,364][root][INFO] - [Epoch 5, Batch 400] loss: 1.394
+[2025-09-29 18:38:37,803][root][INFO] - Finished training
+[2025-09-29 18:38:37,814][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-29 18:38:37,816][root][INFO] - Model parameters set
+[2025-09-29 18:38:37,819][root][INFO] - Model parameters set
+[2025-09-29 18:38:37,820][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-29 18:38:38,727][root][INFO] - [Epoch 1, Batch 100] loss: 2.232
+[2025-09-29 18:38:39,634][root][INFO] - [Epoch 1, Batch 200] loss: 2.110
+[2025-09-29 18:38:40,561][root][INFO] - [Epoch 1, Batch 300] loss: 1.986
+[2025-09-29 18:38:41,477][root][INFO] - [Epoch 1, Batch 400] loss: 1.937
+[2025-09-29 18:38:42,817][root][INFO] - [Epoch 2, Batch 100] loss: 1.797
+[2025-09-29 18:38:43,722][root][INFO] - [Epoch 2, Batch 200] loss: 1.775
+[2025-09-29 18:38:44,639][root][INFO] - [Epoch 2, Batch 300] loss: 1.779
+[2025-09-29 18:38:45,527][root][INFO] - [Epoch 2, Batch 400] loss: 1.775
+[2025-09-29 18:38:46,852][root][INFO] - [Epoch 3, Batch 100] loss: 1.531
+[2025-09-29 18:38:47,872][root][INFO] - [Epoch 3, Batch 200] loss: 1.677
+[2025-09-29 18:38:49,108][root][INFO] - [Epoch 3, Batch 300] loss: 1.586
+[2025-09-29 18:38:50,258][root][INFO] - [Epoch 3, Batch 400] loss: 1.598
+[2025-09-29 18:38:51,597][root][INFO] - [Epoch 4, Batch 100] loss: 1.475
+[2025-09-29 18:38:52,507][root][INFO] - [Epoch 4, Batch 200] loss: 1.489
+[2025-09-29 18:38:53,419][root][INFO] - [Epoch 4, Batch 300] loss: 1.492
+[2025-09-29 18:38:54,359][root][INFO] - [Epoch 4, Batch 400] loss: 1.473
+[2025-09-29 18:38:55,709][root][INFO] - [Epoch 5, Batch 100] loss: 1.322
+[2025-09-29 18:38:56,676][root][INFO] - [Epoch 5, Batch 200] loss: 1.364
+[2025-09-29 18:38:57,594][root][INFO] - [Epoch 5, Batch 300] loss: 1.424
+[2025-09-29 18:38:58,518][root][INFO] - [Epoch 5, Batch 400] loss: 1.331
+[2025-09-29 18:38:58,959][root][INFO] - Finished training
+[2025-09-29 18:38:58,969][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-29 18:38:58,973][root][INFO] - Model parameters set
+[2025-09-29 18:38:58,976][root][INFO] - Model parameters set
+[2025-09-29 18:38:58,977][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-29 18:38:59,891][root][INFO] - [Epoch 1, Batch 100] loss: 2.252
+[2025-09-29 18:39:00,824][root][INFO] - [Epoch 1, Batch 200] loss: 2.062
+[2025-09-29 18:39:01,786][root][INFO] - [Epoch 1, Batch 300] loss: 2.019
+[2025-09-29 18:39:02,713][root][INFO] - [Epoch 1, Batch 400] loss: 1.951
+[2025-09-29 18:39:04,070][root][INFO] - [Epoch 2, Batch 100] loss: 1.800
+[2025-09-29 18:39:05,018][root][INFO] - [Epoch 2, Batch 200] loss: 1.753
+[2025-09-29 18:39:05,928][root][INFO] - [Epoch 2, Batch 300] loss: 1.735
+[2025-09-29 18:39:06,858][root][INFO] - [Epoch 2, Batch 400] loss: 1.719
+[2025-09-29 18:39:08,209][root][INFO] - [Epoch 3, Batch 100] loss: 1.575
+[2025-09-29 18:39:09,121][root][INFO] - [Epoch 3, Batch 200] loss: 1.554
+[2025-09-29 18:39:10,086][root][INFO] - [Epoch 3, Batch 300] loss: 1.561
+[2025-09-29 18:39:11,047][root][INFO] - [Epoch 3, Batch 400] loss: 1.612
+[2025-09-29 18:39:12,392][root][INFO] - [Epoch 4, Batch 100] loss: 1.456
+[2025-09-29 18:39:13,333][root][INFO] - [Epoch 4, Batch 200] loss: 1.493
+[2025-09-29 18:39:14,244][root][INFO] - [Epoch 4, Batch 300] loss: 1.409
+[2025-09-29 18:39:15,181][root][INFO] - [Epoch 4, Batch 400] loss: 1.484
+[2025-09-29 18:39:16,546][root][INFO] - [Epoch 5, Batch 100] loss: 1.282
+[2025-09-29 18:39:17,486][root][INFO] - [Epoch 5, Batch 200] loss: 1.352
+[2025-09-29 18:39:18,391][root][INFO] - [Epoch 5, Batch 300] loss: 1.360
+[2025-09-29 18:39:19,314][root][INFO] - [Epoch 5, Batch 400] loss: 1.342
+[2025-09-29 18:39:19,748][root][INFO] - Finished training
+[2025-09-29 18:39:19,800][root][INFO] - Starting evaluation
+[2025-09-29 18:39:20,314][root][INFO] - Test loss: 79.782, Accuracy: 0.440
+[2025-09-29 18:39:20,318][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-29 18:39:20,321][root][INFO] - Model parameters set
+[2025-09-29 18:39:20,323][root][INFO] - Model parameters set
+[2025-09-29 18:39:20,324][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-29 18:39:21,249][root][INFO] - [Epoch 1, Batch 100] loss: 1.523
+[2025-09-29 18:39:22,160][root][INFO] - [Epoch 1, Batch 200] loss: 1.559
+[2025-09-29 18:39:23,069][root][INFO] - [Epoch 1, Batch 300] loss: 1.519
+[2025-09-29 18:39:23,975][root][INFO] - [Epoch 1, Batch 400] loss: 1.496
+[2025-09-29 18:39:25,318][root][INFO] - [Epoch 2, Batch 100] loss: 1.321
+[2025-09-29 18:39:26,223][root][INFO] - [Epoch 2, Batch 200] loss: 1.360
+[2025-09-29 18:39:27,142][root][INFO] - [Epoch 2, Batch 300] loss: 1.381
+[2025-09-29 18:39:28,055][root][INFO] - [Epoch 2, Batch 400] loss: 1.421
+[2025-09-29 18:39:29,436][root][INFO] - [Epoch 3, Batch 100] loss: 1.154
+[2025-09-29 18:39:30,324][root][INFO] - [Epoch 3, Batch 200] loss: 1.195
+[2025-09-29 18:39:31,114][root][INFO] - [Epoch 3, Batch 300] loss: 1.238
+[2025-09-29 18:39:31,912][root][INFO] - [Epoch 3, Batch 400] loss: 1.316
+[2025-09-29 18:39:33,171][root][INFO] - [Epoch 4, Batch 100] loss: 1.010
+[2025-09-29 18:39:34,052][root][INFO] - [Epoch 4, Batch 200] loss: 1.109
+[2025-09-29 18:39:34,945][root][INFO] - [Epoch 4, Batch 300] loss: 1.114
+[2025-09-29 18:39:35,759][root][INFO] - [Epoch 4, Batch 400] loss: 1.174
+[2025-09-29 18:39:36,961][root][INFO] - [Epoch 5, Batch 100] loss: 0.867
+[2025-09-29 18:39:37,789][root][INFO] - [Epoch 5, Batch 200] loss: 1.013
+[2025-09-29 18:39:38,600][root][INFO] - [Epoch 5, Batch 300] loss: 0.916
+[2025-09-29 18:39:39,407][root][INFO] - [Epoch 5, Batch 400] loss: 1.132
+[2025-09-29 18:39:39,800][root][INFO] - Finished training
+[2025-09-29 18:39:39,811][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-29 18:39:39,813][root][INFO] - Model parameters set
+[2025-09-29 18:39:39,816][root][INFO] - Model parameters set
+[2025-09-29 18:39:39,816][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-29 18:39:40,608][root][INFO] - [Epoch 1, Batch 100] loss: 1.546
+[2025-09-29 18:39:41,411][root][INFO] - [Epoch 1, Batch 200] loss: 1.591
+[2025-09-29 18:39:42,200][root][INFO] - [Epoch 1, Batch 300] loss: 1.463
+[2025-09-29 18:39:43,001][root][INFO] - [Epoch 1, Batch 400] loss: 1.501
+[2025-09-29 18:39:44,195][root][INFO] - [Epoch 2, Batch 100] loss: 1.255
+[2025-09-29 18:39:44,996][root][INFO] - [Epoch 2, Batch 200] loss: 1.357
+[2025-09-29 18:39:45,787][root][INFO] - [Epoch 2, Batch 300] loss: 1.383
+[2025-09-29 18:39:46,596][root][INFO] - [Epoch 2, Batch 400] loss: 1.401
+[2025-09-29 18:39:47,841][root][INFO] - [Epoch 3, Batch 100] loss: 1.193
+[2025-09-29 18:39:48,699][root][INFO] - [Epoch 3, Batch 200] loss: 1.260
+[2025-09-29 18:39:49,513][root][INFO] - [Epoch 3, Batch 300] loss: 1.256
+[2025-09-29 18:39:50,302][root][INFO] - [Epoch 3, Batch 400] loss: 1.181
+[2025-09-29 18:39:51,480][root][INFO] - [Epoch 4, Batch 100] loss: 1.031
+[2025-09-29 18:39:52,276][root][INFO] - [Epoch 4, Batch 200] loss: 1.058
+[2025-09-29 18:39:53,091][root][INFO] - [Epoch 4, Batch 300] loss: 1.153
+[2025-09-29 18:39:53,883][root][INFO] - [Epoch 4, Batch 400] loss: 1.204
+[2025-09-29 18:39:55,059][root][INFO] - [Epoch 5, Batch 100] loss: 0.861
+[2025-09-29 18:39:55,903][root][INFO] - [Epoch 5, Batch 200] loss: 0.945
+[2025-09-29 18:39:56,706][root][INFO] - [Epoch 5, Batch 300] loss: 0.987
+[2025-09-29 18:39:57,508][root][INFO] - [Epoch 5, Batch 400] loss: 1.156
+[2025-09-29 18:39:57,896][root][INFO] - Finished training
+[2025-09-29 18:39:57,906][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-29 18:39:57,909][root][INFO] - Model parameters set
+[2025-09-29 18:39:57,911][root][INFO] - Model parameters set
+[2025-09-29 18:39:57,911][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-29 18:39:58,741][root][INFO] - [Epoch 1, Batch 100] loss: 1.518
+[2025-09-29 18:39:59,554][root][INFO] - [Epoch 1, Batch 200] loss: 1.442
+[2025-09-29 18:40:00,371][root][INFO] - [Epoch 1, Batch 300] loss: 1.507
+[2025-09-29 18:40:01,183][root][INFO] - [Epoch 1, Batch 400] loss: 1.532
+[2025-09-29 18:40:02,364][root][INFO] - [Epoch 2, Batch 100] loss: 1.274
+[2025-09-29 18:40:03,172][root][INFO] - [Epoch 2, Batch 200] loss: 1.448
+[2025-09-29 18:40:03,988][root][INFO] - [Epoch 2, Batch 300] loss: 1.380
+[2025-09-29 18:40:04,787][root][INFO] - [Epoch 2, Batch 400] loss: 1.362
+[2025-09-29 18:40:06,132][root][INFO] - [Epoch 3, Batch 100] loss: 1.172
+[2025-09-29 18:40:07,006][root][INFO] - [Epoch 3, Batch 200] loss: 1.280
+[2025-09-29 18:40:07,913][root][INFO] - [Epoch 3, Batch 300] loss: 1.254
+[2025-09-29 18:40:08,715][root][INFO] - [Epoch 3, Batch 400] loss: 1.182
+[2025-09-29 18:40:09,920][root][INFO] - [Epoch 4, Batch 100] loss: 0.954
+[2025-09-29 18:40:10,739][root][INFO] - [Epoch 4, Batch 200] loss: 1.133
+[2025-09-29 18:40:11,706][root][INFO] - [Epoch 4, Batch 300] loss: 1.109
+[2025-09-29 18:40:12,575][root][INFO] - [Epoch 4, Batch 400] loss: 1.145
+[2025-09-29 18:40:13,787][root][INFO] - [Epoch 5, Batch 100] loss: 0.900
+[2025-09-29 18:40:14,603][root][INFO] - [Epoch 5, Batch 200] loss: 0.965
+[2025-09-29 18:40:15,435][root][INFO] - [Epoch 5, Batch 300] loss: 0.955
+[2025-09-29 18:40:16,247][root][INFO] - [Epoch 5, Batch 400] loss: 1.114
+[2025-09-29 18:40:16,655][root][INFO] - Finished training
+[2025-09-29 18:40:16,666][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-29 18:40:16,669][root][INFO] - Model parameters set
+[2025-09-29 18:40:16,675][root][INFO] - Model parameters set
+[2025-09-29 18:40:16,676][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-29 18:40:17,542][root][INFO] - [Epoch 1, Batch 100] loss: 1.578
+[2025-09-29 18:40:18,369][root][INFO] - [Epoch 1, Batch 200] loss: 1.537
+[2025-09-29 18:40:19,185][root][INFO] - [Epoch 1, Batch 300] loss: 1.522
+[2025-09-29 18:40:19,993][root][INFO] - [Epoch 1, Batch 400] loss: 1.532
+[2025-09-29 18:40:21,208][root][INFO] - [Epoch 2, Batch 100] loss: 1.309
+[2025-09-29 18:40:22,022][root][INFO] - [Epoch 2, Batch 200] loss: 1.428
+[2025-09-29 18:40:22,842][root][INFO] - [Epoch 2, Batch 300] loss: 1.398
+[2025-09-29 18:40:23,679][root][INFO] - [Epoch 2, Batch 400] loss: 1.392
+[2025-09-29 18:40:25,033][root][INFO] - [Epoch 3, Batch 100] loss: 1.174
+[2025-09-29 18:40:26,137][root][INFO] - [Epoch 3, Batch 200] loss: 1.232
+[2025-09-29 18:40:27,087][root][INFO] - [Epoch 3, Batch 300] loss: 1.277
+[2025-09-29 18:40:28,078][root][INFO] - [Epoch 3, Batch 400] loss: 1.318
+[2025-09-29 18:40:29,613][root][INFO] - [Epoch 4, Batch 100] loss: 1.083
+[2025-09-29 18:40:30,671][root][INFO] - [Epoch 4, Batch 200] loss: 1.125
+[2025-09-29 18:40:31,674][root][INFO] - [Epoch 4, Batch 300] loss: 1.161
+[2025-09-29 18:40:33,259][root][INFO] - [Epoch 4, Batch 400] loss: 1.139
+[2025-09-29 18:40:34,866][root][INFO] - [Epoch 5, Batch 100] loss: 0.978
+[2025-09-29 18:40:36,029][root][INFO] - [Epoch 5, Batch 200] loss: 0.994

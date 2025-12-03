@@ -1,0 +1,26 @@
+[2025-09-30 20:03:49,614][root][INFO] - Preparing IID dataset for 10 clients with batch size 10 and validation ratio 0.1
+[2025-09-30 20:03:49,614][root][INFO] - Downloading CIFAR-10 dataset
+[2025-09-30 20:03:51,688][root][INFO] - CIFAR-10 dataset downloaded
+[2025-09-30 20:03:51,713][root][INFO] - Preparing data for client 0
+[2025-09-30 20:03:51,715][root][INFO] - Client 0: 4500 training samples, 500 validation samples
+[2025-09-30 20:03:51,716][root][INFO] - Preparing data for client 1
+[2025-09-30 20:03:51,717][root][INFO] - Client 1: 4500 training samples, 500 validation samples
+[2025-09-30 20:03:51,717][root][INFO] - Preparing data for client 2
+[2025-09-30 20:03:51,719][root][INFO] - Client 2: 4500 training samples, 500 validation samples
+[2025-09-30 20:03:51,719][root][INFO] - Preparing data for client 3
+[2025-09-30 20:03:51,722][root][INFO] - Client 3: 4500 training samples, 500 validation samples
+[2025-09-30 20:03:51,723][root][INFO] - Preparing data for client 4
+[2025-09-30 20:03:51,726][root][INFO] - Client 4: 4500 training samples, 500 validation samples
+[2025-09-30 20:03:51,726][root][INFO] - Preparing data for client 5
+[2025-09-30 20:03:51,730][root][INFO] - Client 5: 4500 training samples, 500 validation samples
+[2025-09-30 20:03:51,731][root][INFO] - Preparing data for client 6
+[2025-09-30 20:03:51,734][root][INFO] - Client 6: 4500 training samples, 500 validation samples
+[2025-09-30 20:03:51,734][root][INFO] - Preparing data for client 7
+[2025-09-30 20:03:51,737][root][INFO] - Client 7: 4500 training samples, 500 validation samples
+[2025-09-30 20:03:51,737][root][INFO] - Preparing data for client 8
+[2025-09-30 20:03:51,741][root][INFO] - Client 8: 4500 training samples, 500 validation samples
+[2025-09-30 20:03:51,741][root][INFO] - Preparing data for client 9
+[2025-09-30 20:03:51,743][root][INFO] - Client 9: 4500 training samples, 500 validation samples
+[2025-09-30 20:03:51,744][root][INFO] - Test dataset prepared
+[2025-09-30 20:04:24,034][root][INFO] - Starting evaluation
+[2025-09-30 20:04:25,610][root][INFO] - Test loss: 93.187, Accuracy: 0.298
