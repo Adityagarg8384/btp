@@ -1,0 +1,214 @@
+[2025-09-28 22:16:29,699][root][INFO] - Preparing IID dataset for 30 clients with batch size 30 and validation ratio 0.1
+[2025-09-28 22:16:29,701][root][INFO] - Downloading CIFAR-10 dataset
+[2025-09-28 22:16:32,612][root][INFO] - CIFAR-10 dataset downloaded
+[2025-09-28 22:16:32,640][root][INFO] - Preparing data for client 0
+[2025-09-28 22:16:32,657][root][INFO] - Client 0: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,658][root][INFO] - Preparing data for client 1
+[2025-09-28 22:16:32,659][root][INFO] - Client 1: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,660][root][INFO] - Preparing data for client 2
+[2025-09-28 22:16:32,660][root][INFO] - Client 2: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,661][root][INFO] - Preparing data for client 3
+[2025-09-28 22:16:32,663][root][INFO] - Client 3: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,663][root][INFO] - Preparing data for client 4
+[2025-09-28 22:16:32,666][root][INFO] - Client 4: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,666][root][INFO] - Preparing data for client 5
+[2025-09-28 22:16:32,670][root][INFO] - Client 5: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,671][root][INFO] - Preparing data for client 6
+[2025-09-28 22:16:32,672][root][INFO] - Client 6: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,674][root][INFO] - Preparing data for client 7
+[2025-09-28 22:16:32,675][root][INFO] - Client 7: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,676][root][INFO] - Preparing data for client 8
+[2025-09-28 22:16:32,677][root][INFO] - Client 8: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,677][root][INFO] - Preparing data for client 9
+[2025-09-28 22:16:32,678][root][INFO] - Client 9: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,679][root][INFO] - Preparing data for client 10
+[2025-09-28 22:16:32,682][root][INFO] - Client 10: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,683][root][INFO] - Preparing data for client 11
+[2025-09-28 22:16:32,685][root][INFO] - Client 11: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,685][root][INFO] - Preparing data for client 12
+[2025-09-28 22:16:32,687][root][INFO] - Client 12: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,687][root][INFO] - Preparing data for client 13
+[2025-09-28 22:16:32,689][root][INFO] - Client 13: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,689][root][INFO] - Preparing data for client 14
+[2025-09-28 22:16:32,690][root][INFO] - Client 14: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,690][root][INFO] - Preparing data for client 15
+[2025-09-28 22:16:32,693][root][INFO] - Client 15: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,693][root][INFO] - Preparing data for client 16
+[2025-09-28 22:16:32,695][root][INFO] - Client 16: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,695][root][INFO] - Preparing data for client 17
+[2025-09-28 22:16:32,696][root][INFO] - Client 17: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,696][root][INFO] - Preparing data for client 18
+[2025-09-28 22:16:32,698][root][INFO] - Client 18: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,698][root][INFO] - Preparing data for client 19
+[2025-09-28 22:16:32,699][root][INFO] - Client 19: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,701][root][INFO] - Preparing data for client 20
+[2025-09-28 22:16:32,702][root][INFO] - Client 20: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,702][root][INFO] - Preparing data for client 21
+[2025-09-28 22:16:32,703][root][INFO] - Client 21: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,703][root][INFO] - Preparing data for client 22
+[2025-09-28 22:16:32,705][root][INFO] - Client 22: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,705][root][INFO] - Preparing data for client 23
+[2025-09-28 22:16:32,708][root][INFO] - Client 23: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,708][root][INFO] - Preparing data for client 24
+[2025-09-28 22:16:32,711][root][INFO] - Client 24: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,711][root][INFO] - Preparing data for client 25
+[2025-09-28 22:16:32,712][root][INFO] - Client 25: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,712][root][INFO] - Preparing data for client 26
+[2025-09-28 22:16:32,713][root][INFO] - Client 26: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,713][root][INFO] - Preparing data for client 27
+[2025-09-28 22:16:32,715][root][INFO] - Client 27: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,716][root][INFO] - Preparing data for client 28
+[2025-09-28 22:16:32,717][root][INFO] - Client 28: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,717][root][INFO] - Preparing data for client 29
+[2025-09-28 22:16:32,718][root][INFO] - Client 29: 1494 training samples, 166 validation samples
+[2025-09-28 22:16:32,722][root][INFO] - Test dataset prepared
+[2025-09-28 22:16:33,909][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:16:33,917][root][INFO] - Model parameters set
+[2025-09-28 22:16:33,920][root][INFO] - Model parameters set
+[2025-09-28 22:16:33,920][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:16:35,779][root][INFO] - Finished training
+[2025-09-28 22:16:35,809][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:16:35,812][root][INFO] - Model parameters set
+[2025-09-28 22:16:35,814][root][INFO] - Model parameters set
+[2025-09-28 22:16:35,815][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:16:36,845][root][INFO] - Finished training
+[2025-09-28 22:16:36,854][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:16:36,857][root][INFO] - Model parameters set
+[2025-09-28 22:16:36,859][root][INFO] - Model parameters set
+[2025-09-28 22:16:36,859][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:16:37,746][root][INFO] - Finished training
+[2025-09-28 22:16:37,754][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:16:37,757][root][INFO] - Model parameters set
+[2025-09-28 22:16:37,760][root][INFO] - Model parameters set
+[2025-09-28 22:16:37,760][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:16:38,681][root][INFO] - Finished training
+[2025-09-28 22:16:38,690][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:16:38,692][root][INFO] - Model parameters set
+[2025-09-28 22:16:38,695][root][INFO] - Model parameters set
+[2025-09-28 22:16:38,695][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:16:39,835][root][INFO] - Finished training
+[2025-09-28 22:16:39,858][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:16:39,865][root][INFO] - Model parameters set
+[2025-09-28 22:16:39,870][root][INFO] - Model parameters set
+[2025-09-28 22:16:39,871][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:16:42,191][root][INFO] - Finished training
+[2025-09-28 22:16:42,237][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:16:42,245][root][INFO] - Model parameters set
+[2025-09-28 22:16:42,263][root][INFO] - Model parameters set
+[2025-09-28 22:16:42,277][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:16:44,907][root][INFO] - Finished training
+[2025-09-28 22:16:44,925][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:16:44,929][root][INFO] - Model parameters set
+[2025-09-28 22:16:44,933][root][INFO] - Model parameters set
+[2025-09-28 22:16:44,934][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:16:46,969][root][INFO] - Finished training
+[2025-09-28 22:16:47,003][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:16:47,021][root][INFO] - Model parameters set
+[2025-09-28 22:16:47,069][root][INFO] - Model parameters set
+[2025-09-28 22:16:47,070][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:16:48,698][root][INFO] - Finished training
+[2025-09-28 22:16:48,718][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:16:48,722][root][INFO] - Model parameters set
+[2025-09-28 22:16:48,727][root][INFO] - Model parameters set
+[2025-09-28 22:16:48,728][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:16:49,728][root][INFO] - Finished training
+[2025-09-28 22:16:49,740][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:16:49,744][root][INFO] - Model parameters set
+[2025-09-28 22:16:49,748][root][INFO] - Model parameters set
+[2025-09-28 22:16:49,748][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:16:50,710][root][INFO] - Finished training
+[2025-09-28 22:16:50,721][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:16:50,727][root][INFO] - Model parameters set
+[2025-09-28 22:16:50,732][root][INFO] - Model parameters set
+[2025-09-28 22:16:50,732][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:16:52,182][root][INFO] - Finished training
+[2025-09-28 22:16:52,210][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:16:52,216][root][INFO] - Model parameters set
+[2025-09-28 22:16:52,225][root][INFO] - Model parameters set
+[2025-09-28 22:16:52,226][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:16:54,520][root][INFO] - Finished training
+[2025-09-28 22:16:54,550][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:16:54,554][root][INFO] - Model parameters set
+[2025-09-28 22:16:54,559][root][INFO] - Model parameters set
+[2025-09-28 22:16:54,561][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:16:56,442][root][INFO] - Finished training
+[2025-09-28 22:16:56,460][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:16:56,463][root][INFO] - Model parameters set
+[2025-09-28 22:16:56,472][root][INFO] - Model parameters set
+[2025-09-28 22:16:56,474][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:16:58,066][root][INFO] - Finished training
+[2025-09-28 22:16:58,084][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:16:58,090][root][INFO] - Model parameters set
+[2025-09-28 22:16:58,094][root][INFO] - Model parameters set
+[2025-09-28 22:16:58,097][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:16:59,173][root][INFO] - Finished training
+[2025-09-28 22:16:59,186][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:16:59,190][root][INFO] - Model parameters set
+[2025-09-28 22:16:59,192][root][INFO] - Model parameters set
+[2025-09-28 22:16:59,192][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:17:00,198][root][INFO] - Finished training
+[2025-09-28 22:17:00,211][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:17:00,215][root][INFO] - Model parameters set
+[2025-09-28 22:17:00,219][root][INFO] - Model parameters set
+[2025-09-28 22:17:00,221][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:17:01,275][root][INFO] - Finished training
+[2025-09-28 22:17:01,288][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:17:01,293][root][INFO] - Model parameters set
+[2025-09-28 22:17:01,296][root][INFO] - Model parameters set
+[2025-09-28 22:17:01,297][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:17:02,275][root][INFO] - Finished training
+[2025-09-28 22:17:02,290][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:17:02,293][root][INFO] - Model parameters set
+[2025-09-28 22:17:02,297][root][INFO] - Model parameters set
+[2025-09-28 22:17:02,297][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:17:03,348][root][INFO] - Finished training
+[2025-09-28 22:17:03,360][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:17:03,364][root][INFO] - Model parameters set
+[2025-09-28 22:17:03,367][root][INFO] - Model parameters set
+[2025-09-28 22:17:03,368][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:17:04,324][root][INFO] - Finished training
+[2025-09-28 22:17:04,339][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:17:04,343][root][INFO] - Model parameters set
+[2025-09-28 22:17:04,345][root][INFO] - Model parameters set
+[2025-09-28 22:17:04,346][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:17:05,343][root][INFO] - Finished training
+[2025-09-28 22:17:05,355][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:17:05,359][root][INFO] - Model parameters set
+[2025-09-28 22:17:05,362][root][INFO] - Model parameters set
+[2025-09-28 22:17:05,362][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:17:06,352][root][INFO] - Finished training
+[2025-09-28 22:17:06,363][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:17:06,366][root][INFO] - Model parameters set
+[2025-09-28 22:17:06,369][root][INFO] - Model parameters set
+[2025-09-28 22:17:06,369][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:17:07,343][root][INFO] - Finished training
+[2025-09-28 22:17:07,356][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:17:07,358][root][INFO] - Model parameters set
+[2025-09-28 22:17:07,362][root][INFO] - Model parameters set
+[2025-09-28 22:17:07,362][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:17:08,543][root][INFO] - Finished training
+[2025-09-28 22:17:08,555][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:17:08,558][root][INFO] - Model parameters set
+[2025-09-28 22:17:08,564][root][INFO] - Model parameters set
+[2025-09-28 22:17:08,565][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:17:09,473][root][INFO] - Finished training
+[2025-09-28 22:17:09,492][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:17:09,495][root][INFO] - Model parameters set
+[2025-09-28 22:17:09,497][root][INFO] - Model parameters set
+[2025-09-28 22:17:09,498][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:17:10,404][root][INFO] - Finished training
+[2025-09-28 22:17:10,428][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:17:10,431][root][INFO] - Model parameters set
+[2025-09-28 22:17:10,434][root][INFO] - Model parameters set
+[2025-09-28 22:17:10,435][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:17:11,370][root][INFO] - Finished training
+[2025-09-28 22:17:11,381][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:17:11,384][root][INFO] - Model parameters set
+[2025-09-28 22:17:11,386][root][INFO] - Model parameters set
+[2025-09-28 22:17:11,386][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:17:12,265][root][INFO] - Finished training
+[2025-09-28 22:17:12,276][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 22:17:12,279][root][INFO] - Model parameters set
+[2025-09-28 22:17:12,282][root][INFO] - Model parameters set
+[2025-09-28 22:17:12,282][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-28 22:17:13,139][root][INFO] - Finished training

@@ -1,0 +1,379 @@
+[2025-09-28 22:12:07,250][root][INFO] - Preparing IID dataset for 30 clients with batch size 30 and validation ratio 0.1
+[2025-09-28 22:12:07,251][root][INFO] - Downloading CIFAR-10 dataset
+[2025-09-28 22:12:09,719][root][INFO] - CIFAR-10 dataset downloaded
+[2025-09-28 22:12:09,761][root][INFO] - Preparing data for client 0
+[2025-09-28 22:12:09,778][root][INFO] - Client 0: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,778][root][INFO] - Preparing data for client 1
+[2025-09-28 22:12:09,778][root][INFO] - Client 1: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,779][root][INFO] - Preparing data for client 2
+[2025-09-28 22:12:09,780][root][INFO] - Client 2: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,780][root][INFO] - Preparing data for client 3
+[2025-09-28 22:12:09,781][root][INFO] - Client 3: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,782][root][INFO] - Preparing data for client 4
+[2025-09-28 22:12:09,783][root][INFO] - Client 4: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,783][root][INFO] - Preparing data for client 5
+[2025-09-28 22:12:09,784][root][INFO] - Client 5: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,785][root][INFO] - Preparing data for client 6
+[2025-09-28 22:12:09,786][root][INFO] - Client 6: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,787][root][INFO] - Preparing data for client 7
+[2025-09-28 22:12:09,789][root][INFO] - Client 7: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,791][root][INFO] - Preparing data for client 8
+[2025-09-28 22:12:09,793][root][INFO] - Client 8: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,793][root][INFO] - Preparing data for client 9
+[2025-09-28 22:12:09,794][root][INFO] - Client 9: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,795][root][INFO] - Preparing data for client 10
+[2025-09-28 22:12:09,796][root][INFO] - Client 10: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,796][root][INFO] - Preparing data for client 11
+[2025-09-28 22:12:09,798][root][INFO] - Client 11: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,798][root][INFO] - Preparing data for client 12
+[2025-09-28 22:12:09,799][root][INFO] - Client 12: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,800][root][INFO] - Preparing data for client 13
+[2025-09-28 22:12:09,802][root][INFO] - Client 13: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,802][root][INFO] - Preparing data for client 14
+[2025-09-28 22:12:09,806][root][INFO] - Client 14: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,808][root][INFO] - Preparing data for client 15
+[2025-09-28 22:12:09,810][root][INFO] - Client 15: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,810][root][INFO] - Preparing data for client 16
+[2025-09-28 22:12:09,811][root][INFO] - Client 16: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,812][root][INFO] - Preparing data for client 17
+[2025-09-28 22:12:09,813][root][INFO] - Client 17: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,813][root][INFO] - Preparing data for client 18
+[2025-09-28 22:12:09,814][root][INFO] - Client 18: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,815][root][INFO] - Preparing data for client 19
+[2025-09-28 22:12:09,817][root][INFO] - Client 19: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,818][root][INFO] - Preparing data for client 20
+[2025-09-28 22:12:09,820][root][INFO] - Client 20: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,820][root][INFO] - Preparing data for client 21
+[2025-09-28 22:12:09,822][root][INFO] - Client 21: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,822][root][INFO] - Preparing data for client 22
+[2025-09-28 22:12:09,824][root][INFO] - Client 22: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,825][root][INFO] - Preparing data for client 23
+[2025-09-28 22:12:09,826][root][INFO] - Client 23: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,827][root][INFO] - Preparing data for client 24
+[2025-09-28 22:12:09,829][root][INFO] - Client 24: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,830][root][INFO] - Preparing data for client 25
+[2025-09-28 22:12:09,832][root][INFO] - Client 25: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,833][root][INFO] - Preparing data for client 26
+[2025-09-28 22:12:09,834][root][INFO] - Client 26: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,834][root][INFO] - Preparing data for client 27
+[2025-09-28 22:12:09,836][root][INFO] - Client 27: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,837][root][INFO] - Preparing data for client 28
+[2025-09-28 22:12:09,839][root][INFO] - Client 28: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,839][root][INFO] - Preparing data for client 29
+[2025-09-28 22:12:09,841][root][INFO] - Client 29: 1494 training samples, 166 validation samples
+[2025-09-28 22:12:09,844][root][INFO] - Test dataset prepared
+[2025-09-28 22:12:11,302][root][INFO] - Server initial param 'model.features.0.0.weight': shape (32, 3, 3, 3), size 864
+[2025-09-28 22:12:11,302][root][INFO] - Server initial param 'model.features.0.1.weight': shape (32,), size 32
+[2025-09-28 22:12:11,303][root][INFO] - Server initial param 'model.features.0.1.bias': shape (32,), size 32
+[2025-09-28 22:12:11,303][root][INFO] - Server initial param 'model.features.0.1.running_mean': shape (32,), size 32
+[2025-09-28 22:12:11,303][root][INFO] - Server initial param 'model.features.0.1.running_var': shape (32,), size 32
+[2025-09-28 22:12:11,304][root][INFO] - Server initial param 'model.features.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,304][root][INFO] - Server initial param 'model.features.1.conv.0.0.weight': shape (32, 1, 3, 3), size 288
+[2025-09-28 22:12:11,304][root][INFO] - Server initial param 'model.features.1.conv.0.1.weight': shape (32,), size 32
+[2025-09-28 22:12:11,305][root][INFO] - Server initial param 'model.features.1.conv.0.1.bias': shape (32,), size 32
+[2025-09-28 22:12:11,305][root][INFO] - Server initial param 'model.features.1.conv.0.1.running_mean': shape (32,), size 32
+[2025-09-28 22:12:11,305][root][INFO] - Server initial param 'model.features.1.conv.0.1.running_var': shape (32,), size 32
+[2025-09-28 22:12:11,305][root][INFO] - Server initial param 'model.features.1.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,306][root][INFO] - Server initial param 'model.features.1.conv.1.weight': shape (16, 32, 1, 1), size 512
+[2025-09-28 22:12:11,306][root][INFO] - Server initial param 'model.features.1.conv.2.weight': shape (16,), size 16
+[2025-09-28 22:12:11,306][root][INFO] - Server initial param 'model.features.1.conv.2.bias': shape (16,), size 16
+[2025-09-28 22:12:11,307][root][INFO] - Server initial param 'model.features.1.conv.2.running_mean': shape (16,), size 16
+[2025-09-28 22:12:11,307][root][INFO] - Server initial param 'model.features.1.conv.2.running_var': shape (16,), size 16
+[2025-09-28 22:12:11,307][root][INFO] - Server initial param 'model.features.1.conv.2.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,308][root][INFO] - Server initial param 'model.features.2.conv.0.0.weight': shape (96, 16, 1, 1), size 1536
+[2025-09-28 22:12:11,308][root][INFO] - Server initial param 'model.features.2.conv.0.1.weight': shape (96,), size 96
+[2025-09-28 22:12:11,308][root][INFO] - Server initial param 'model.features.2.conv.0.1.bias': shape (96,), size 96
+[2025-09-28 22:12:11,309][root][INFO] - Server initial param 'model.features.2.conv.0.1.running_mean': shape (96,), size 96
+[2025-09-28 22:12:11,309][root][INFO] - Server initial param 'model.features.2.conv.0.1.running_var': shape (96,), size 96
+[2025-09-28 22:12:11,309][root][INFO] - Server initial param 'model.features.2.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,310][root][INFO] - Server initial param 'model.features.2.conv.1.0.weight': shape (96, 1, 3, 3), size 864
+[2025-09-28 22:12:11,310][root][INFO] - Server initial param 'model.features.2.conv.1.1.weight': shape (96,), size 96
+[2025-09-28 22:12:11,310][root][INFO] - Server initial param 'model.features.2.conv.1.1.bias': shape (96,), size 96
+[2025-09-28 22:12:11,311][root][INFO] - Server initial param 'model.features.2.conv.1.1.running_mean': shape (96,), size 96
+[2025-09-28 22:12:11,311][root][INFO] - Server initial param 'model.features.2.conv.1.1.running_var': shape (96,), size 96
+[2025-09-28 22:12:11,311][root][INFO] - Server initial param 'model.features.2.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,312][root][INFO] - Server initial param 'model.features.2.conv.2.weight': shape (24, 96, 1, 1), size 2304
+[2025-09-28 22:12:11,312][root][INFO] - Server initial param 'model.features.2.conv.3.weight': shape (24,), size 24
+[2025-09-28 22:12:11,312][root][INFO] - Server initial param 'model.features.2.conv.3.bias': shape (24,), size 24
+[2025-09-28 22:12:11,313][root][INFO] - Server initial param 'model.features.2.conv.3.running_mean': shape (24,), size 24
+[2025-09-28 22:12:11,313][root][INFO] - Server initial param 'model.features.2.conv.3.running_var': shape (24,), size 24
+[2025-09-28 22:12:11,314][root][INFO] - Server initial param 'model.features.2.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,314][root][INFO] - Server initial param 'model.features.3.conv.0.0.weight': shape (144, 24, 1, 1), size 3456
+[2025-09-28 22:12:11,315][root][INFO] - Server initial param 'model.features.3.conv.0.1.weight': shape (144,), size 144
+[2025-09-28 22:12:11,315][root][INFO] - Server initial param 'model.features.3.conv.0.1.bias': shape (144,), size 144
+[2025-09-28 22:12:11,315][root][INFO] - Server initial param 'model.features.3.conv.0.1.running_mean': shape (144,), size 144
+[2025-09-28 22:12:11,316][root][INFO] - Server initial param 'model.features.3.conv.0.1.running_var': shape (144,), size 144
+[2025-09-28 22:12:11,316][root][INFO] - Server initial param 'model.features.3.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,316][root][INFO] - Server initial param 'model.features.3.conv.1.0.weight': shape (144, 1, 3, 3), size 1296
+[2025-09-28 22:12:11,317][root][INFO] - Server initial param 'model.features.3.conv.1.1.weight': shape (144,), size 144
+[2025-09-28 22:12:11,317][root][INFO] - Server initial param 'model.features.3.conv.1.1.bias': shape (144,), size 144
+[2025-09-28 22:12:11,317][root][INFO] - Server initial param 'model.features.3.conv.1.1.running_mean': shape (144,), size 144
+[2025-09-28 22:12:11,318][root][INFO] - Server initial param 'model.features.3.conv.1.1.running_var': shape (144,), size 144
+[2025-09-28 22:12:11,318][root][INFO] - Server initial param 'model.features.3.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,319][root][INFO] - Server initial param 'model.features.3.conv.2.weight': shape (24, 144, 1, 1), size 3456
+[2025-09-28 22:12:11,319][root][INFO] - Server initial param 'model.features.3.conv.3.weight': shape (24,), size 24
+[2025-09-28 22:12:11,319][root][INFO] - Server initial param 'model.features.3.conv.3.bias': shape (24,), size 24
+[2025-09-28 22:12:11,320][root][INFO] - Server initial param 'model.features.3.conv.3.running_mean': shape (24,), size 24
+[2025-09-28 22:12:11,320][root][INFO] - Server initial param 'model.features.3.conv.3.running_var': shape (24,), size 24
+[2025-09-28 22:12:11,321][root][INFO] - Server initial param 'model.features.3.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,321][root][INFO] - Server initial param 'model.features.4.conv.0.0.weight': shape (144, 24, 1, 1), size 3456
+[2025-09-28 22:12:11,321][root][INFO] - Server initial param 'model.features.4.conv.0.1.weight': shape (144,), size 144
+[2025-09-28 22:12:11,322][root][INFO] - Server initial param 'model.features.4.conv.0.1.bias': shape (144,), size 144
+[2025-09-28 22:12:11,322][root][INFO] - Server initial param 'model.features.4.conv.0.1.running_mean': shape (144,), size 144
+[2025-09-28 22:12:11,322][root][INFO] - Server initial param 'model.features.4.conv.0.1.running_var': shape (144,), size 144
+[2025-09-28 22:12:11,323][root][INFO] - Server initial param 'model.features.4.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,323][root][INFO] - Server initial param 'model.features.4.conv.1.0.weight': shape (144, 1, 3, 3), size 1296
+[2025-09-28 22:12:11,323][root][INFO] - Server initial param 'model.features.4.conv.1.1.weight': shape (144,), size 144
+[2025-09-28 22:12:11,324][root][INFO] - Server initial param 'model.features.4.conv.1.1.bias': shape (144,), size 144
+[2025-09-28 22:12:11,324][root][INFO] - Server initial param 'model.features.4.conv.1.1.running_mean': shape (144,), size 144
+[2025-09-28 22:12:11,324][root][INFO] - Server initial param 'model.features.4.conv.1.1.running_var': shape (144,), size 144
+[2025-09-28 22:12:11,325][root][INFO] - Server initial param 'model.features.4.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,325][root][INFO] - Server initial param 'model.features.4.conv.2.weight': shape (32, 144, 1, 1), size 4608
+[2025-09-28 22:12:11,325][root][INFO] - Server initial param 'model.features.4.conv.3.weight': shape (32,), size 32
+[2025-09-28 22:12:11,326][root][INFO] - Server initial param 'model.features.4.conv.3.bias': shape (32,), size 32
+[2025-09-28 22:12:11,326][root][INFO] - Server initial param 'model.features.4.conv.3.running_mean': shape (32,), size 32
+[2025-09-28 22:12:11,327][root][INFO] - Server initial param 'model.features.4.conv.3.running_var': shape (32,), size 32
+[2025-09-28 22:12:11,327][root][INFO] - Server initial param 'model.features.4.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,328][root][INFO] - Server initial param 'model.features.5.conv.0.0.weight': shape (192, 32, 1, 1), size 6144
+[2025-09-28 22:12:11,328][root][INFO] - Server initial param 'model.features.5.conv.0.1.weight': shape (192,), size 192
+[2025-09-28 22:12:11,328][root][INFO] - Server initial param 'model.features.5.conv.0.1.bias': shape (192,), size 192
+[2025-09-28 22:12:11,329][root][INFO] - Server initial param 'model.features.5.conv.0.1.running_mean': shape (192,), size 192
+[2025-09-28 22:12:11,330][root][INFO] - Server initial param 'model.features.5.conv.0.1.running_var': shape (192,), size 192
+[2025-09-28 22:12:11,330][root][INFO] - Server initial param 'model.features.5.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,331][root][INFO] - Server initial param 'model.features.5.conv.1.0.weight': shape (192, 1, 3, 3), size 1728
+[2025-09-28 22:12:11,331][root][INFO] - Server initial param 'model.features.5.conv.1.1.weight': shape (192,), size 192
+[2025-09-28 22:12:11,332][root][INFO] - Server initial param 'model.features.5.conv.1.1.bias': shape (192,), size 192
+[2025-09-28 22:12:11,332][root][INFO] - Server initial param 'model.features.5.conv.1.1.running_mean': shape (192,), size 192
+[2025-09-28 22:12:11,333][root][INFO] - Server initial param 'model.features.5.conv.1.1.running_var': shape (192,), size 192
+[2025-09-28 22:12:11,333][root][INFO] - Server initial param 'model.features.5.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,334][root][INFO] - Server initial param 'model.features.5.conv.2.weight': shape (32, 192, 1, 1), size 6144
+[2025-09-28 22:12:11,334][root][INFO] - Server initial param 'model.features.5.conv.3.weight': shape (32,), size 32
+[2025-09-28 22:12:11,334][root][INFO] - Server initial param 'model.features.5.conv.3.bias': shape (32,), size 32
+[2025-09-28 22:12:11,335][root][INFO] - Server initial param 'model.features.5.conv.3.running_mean': shape (32,), size 32
+[2025-09-28 22:12:11,335][root][INFO] - Server initial param 'model.features.5.conv.3.running_var': shape (32,), size 32
+[2025-09-28 22:12:11,336][root][INFO] - Server initial param 'model.features.5.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,337][root][INFO] - Server initial param 'model.features.6.conv.0.0.weight': shape (192, 32, 1, 1), size 6144
+[2025-09-28 22:12:11,338][root][INFO] - Server initial param 'model.features.6.conv.0.1.weight': shape (192,), size 192
+[2025-09-28 22:12:11,338][root][INFO] - Server initial param 'model.features.6.conv.0.1.bias': shape (192,), size 192
+[2025-09-28 22:12:11,339][root][INFO] - Server initial param 'model.features.6.conv.0.1.running_mean': shape (192,), size 192
+[2025-09-28 22:12:11,339][root][INFO] - Server initial param 'model.features.6.conv.0.1.running_var': shape (192,), size 192
+[2025-09-28 22:12:11,340][root][INFO] - Server initial param 'model.features.6.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,341][root][INFO] - Server initial param 'model.features.6.conv.1.0.weight': shape (192, 1, 3, 3), size 1728
+[2025-09-28 22:12:11,343][root][INFO] - Server initial param 'model.features.6.conv.1.1.weight': shape (192,), size 192
+[2025-09-28 22:12:11,343][root][INFO] - Server initial param 'model.features.6.conv.1.1.bias': shape (192,), size 192
+[2025-09-28 22:12:11,344][root][INFO] - Server initial param 'model.features.6.conv.1.1.running_mean': shape (192,), size 192
+[2025-09-28 22:12:11,344][root][INFO] - Server initial param 'model.features.6.conv.1.1.running_var': shape (192,), size 192
+[2025-09-28 22:12:11,345][root][INFO] - Server initial param 'model.features.6.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,345][root][INFO] - Server initial param 'model.features.6.conv.2.weight': shape (32, 192, 1, 1), size 6144
+[2025-09-28 22:12:11,346][root][INFO] - Server initial param 'model.features.6.conv.3.weight': shape (32,), size 32
+[2025-09-28 22:12:11,346][root][INFO] - Server initial param 'model.features.6.conv.3.bias': shape (32,), size 32
+[2025-09-28 22:12:11,347][root][INFO] - Server initial param 'model.features.6.conv.3.running_mean': shape (32,), size 32
+[2025-09-28 22:12:11,347][root][INFO] - Server initial param 'model.features.6.conv.3.running_var': shape (32,), size 32
+[2025-09-28 22:12:11,348][root][INFO] - Server initial param 'model.features.6.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,348][root][INFO] - Server initial param 'model.features.7.conv.0.0.weight': shape (192, 32, 1, 1), size 6144
+[2025-09-28 22:12:11,349][root][INFO] - Server initial param 'model.features.7.conv.0.1.weight': shape (192,), size 192
+[2025-09-28 22:12:11,349][root][INFO] - Server initial param 'model.features.7.conv.0.1.bias': shape (192,), size 192
+[2025-09-28 22:12:11,350][root][INFO] - Server initial param 'model.features.7.conv.0.1.running_mean': shape (192,), size 192
+[2025-09-28 22:12:11,350][root][INFO] - Server initial param 'model.features.7.conv.0.1.running_var': shape (192,), size 192
+[2025-09-28 22:12:11,351][root][INFO] - Server initial param 'model.features.7.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,351][root][INFO] - Server initial param 'model.features.7.conv.1.0.weight': shape (192, 1, 3, 3), size 1728
+[2025-09-28 22:12:11,352][root][INFO] - Server initial param 'model.features.7.conv.1.1.weight': shape (192,), size 192
+[2025-09-28 22:12:11,352][root][INFO] - Server initial param 'model.features.7.conv.1.1.bias': shape (192,), size 192
+[2025-09-28 22:12:11,353][root][INFO] - Server initial param 'model.features.7.conv.1.1.running_mean': shape (192,), size 192
+[2025-09-28 22:12:11,354][root][INFO] - Server initial param 'model.features.7.conv.1.1.running_var': shape (192,), size 192
+[2025-09-28 22:12:11,355][root][INFO] - Server initial param 'model.features.7.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,356][root][INFO] - Server initial param 'model.features.7.conv.2.weight': shape (64, 192, 1, 1), size 12288
+[2025-09-28 22:12:11,357][root][INFO] - Server initial param 'model.features.7.conv.3.weight': shape (64,), size 64
+[2025-09-28 22:12:11,359][root][INFO] - Server initial param 'model.features.7.conv.3.bias': shape (64,), size 64
+[2025-09-28 22:12:11,360][root][INFO] - Server initial param 'model.features.7.conv.3.running_mean': shape (64,), size 64
+[2025-09-28 22:12:11,361][root][INFO] - Server initial param 'model.features.7.conv.3.running_var': shape (64,), size 64
+[2025-09-28 22:12:11,361][root][INFO] - Server initial param 'model.features.7.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,362][root][INFO] - Server initial param 'model.features.8.conv.0.0.weight': shape (384, 64, 1, 1), size 24576
+[2025-09-28 22:12:11,363][root][INFO] - Server initial param 'model.features.8.conv.0.1.weight': shape (384,), size 384
+[2025-09-28 22:12:11,363][root][INFO] - Server initial param 'model.features.8.conv.0.1.bias': shape (384,), size 384
+[2025-09-28 22:12:11,364][root][INFO] - Server initial param 'model.features.8.conv.0.1.running_mean': shape (384,), size 384
+[2025-09-28 22:12:11,366][root][INFO] - Server initial param 'model.features.8.conv.0.1.running_var': shape (384,), size 384
+[2025-09-28 22:12:11,366][root][INFO] - Server initial param 'model.features.8.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,367][root][INFO] - Server initial param 'model.features.8.conv.1.0.weight': shape (384, 1, 3, 3), size 3456
+[2025-09-28 22:12:11,368][root][INFO] - Server initial param 'model.features.8.conv.1.1.weight': shape (384,), size 384
+[2025-09-28 22:12:11,368][root][INFO] - Server initial param 'model.features.8.conv.1.1.bias': shape (384,), size 384
+[2025-09-28 22:12:11,368][root][INFO] - Server initial param 'model.features.8.conv.1.1.running_mean': shape (384,), size 384
+[2025-09-28 22:12:11,369][root][INFO] - Server initial param 'model.features.8.conv.1.1.running_var': shape (384,), size 384
+[2025-09-28 22:12:11,369][root][INFO] - Server initial param 'model.features.8.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,370][root][INFO] - Server initial param 'model.features.8.conv.2.weight': shape (64, 384, 1, 1), size 24576
+[2025-09-28 22:12:11,370][root][INFO] - Server initial param 'model.features.8.conv.3.weight': shape (64,), size 64
+[2025-09-28 22:12:11,371][root][INFO] - Server initial param 'model.features.8.conv.3.bias': shape (64,), size 64
+[2025-09-28 22:12:11,371][root][INFO] - Server initial param 'model.features.8.conv.3.running_mean': shape (64,), size 64
+[2025-09-28 22:12:11,373][root][INFO] - Server initial param 'model.features.8.conv.3.running_var': shape (64,), size 64
+[2025-09-28 22:12:11,373][root][INFO] - Server initial param 'model.features.8.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,373][root][INFO] - Server initial param 'model.features.9.conv.0.0.weight': shape (384, 64, 1, 1), size 24576
+[2025-09-28 22:12:11,374][root][INFO] - Server initial param 'model.features.9.conv.0.1.weight': shape (384,), size 384
+[2025-09-28 22:12:11,374][root][INFO] - Server initial param 'model.features.9.conv.0.1.bias': shape (384,), size 384
+[2025-09-28 22:12:11,375][root][INFO] - Server initial param 'model.features.9.conv.0.1.running_mean': shape (384,), size 384
+[2025-09-28 22:12:11,375][root][INFO] - Server initial param 'model.features.9.conv.0.1.running_var': shape (384,), size 384
+[2025-09-28 22:12:11,376][root][INFO] - Server initial param 'model.features.9.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,376][root][INFO] - Server initial param 'model.features.9.conv.1.0.weight': shape (384, 1, 3, 3), size 3456
+[2025-09-28 22:12:11,376][root][INFO] - Server initial param 'model.features.9.conv.1.1.weight': shape (384,), size 384
+[2025-09-28 22:12:11,377][root][INFO] - Server initial param 'model.features.9.conv.1.1.bias': shape (384,), size 384
+[2025-09-28 22:12:11,377][root][INFO] - Server initial param 'model.features.9.conv.1.1.running_mean': shape (384,), size 384
+[2025-09-28 22:12:11,378][root][INFO] - Server initial param 'model.features.9.conv.1.1.running_var': shape (384,), size 384
+[2025-09-28 22:12:11,378][root][INFO] - Server initial param 'model.features.9.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,379][root][INFO] - Server initial param 'model.features.9.conv.2.weight': shape (64, 384, 1, 1), size 24576
+[2025-09-28 22:12:11,380][root][INFO] - Server initial param 'model.features.9.conv.3.weight': shape (64,), size 64
+[2025-09-28 22:12:11,380][root][INFO] - Server initial param 'model.features.9.conv.3.bias': shape (64,), size 64
+[2025-09-28 22:12:11,381][root][INFO] - Server initial param 'model.features.9.conv.3.running_mean': shape (64,), size 64
+[2025-09-28 22:12:11,381][root][INFO] - Server initial param 'model.features.9.conv.3.running_var': shape (64,), size 64
+[2025-09-28 22:12:11,382][root][INFO] - Server initial param 'model.features.9.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,382][root][INFO] - Server initial param 'model.features.10.conv.0.0.weight': shape (384, 64, 1, 1), size 24576
+[2025-09-28 22:12:11,382][root][INFO] - Server initial param 'model.features.10.conv.0.1.weight': shape (384,), size 384
+[2025-09-28 22:12:11,383][root][INFO] - Server initial param 'model.features.10.conv.0.1.bias': shape (384,), size 384
+[2025-09-28 22:12:11,383][root][INFO] - Server initial param 'model.features.10.conv.0.1.running_mean': shape (384,), size 384
+[2025-09-28 22:12:11,383][root][INFO] - Server initial param 'model.features.10.conv.0.1.running_var': shape (384,), size 384
+[2025-09-28 22:12:11,384][root][INFO] - Server initial param 'model.features.10.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,384][root][INFO] - Server initial param 'model.features.10.conv.1.0.weight': shape (384, 1, 3, 3), size 3456
+[2025-09-28 22:12:11,384][root][INFO] - Server initial param 'model.features.10.conv.1.1.weight': shape (384,), size 384
+[2025-09-28 22:12:11,385][root][INFO] - Server initial param 'model.features.10.conv.1.1.bias': shape (384,), size 384
+[2025-09-28 22:12:11,385][root][INFO] - Server initial param 'model.features.10.conv.1.1.running_mean': shape (384,), size 384
+[2025-09-28 22:12:11,385][root][INFO] - Server initial param 'model.features.10.conv.1.1.running_var': shape (384,), size 384
+[2025-09-28 22:12:11,386][root][INFO] - Server initial param 'model.features.10.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,386][root][INFO] - Server initial param 'model.features.10.conv.2.weight': shape (64, 384, 1, 1), size 24576
+[2025-09-28 22:12:11,386][root][INFO] - Server initial param 'model.features.10.conv.3.weight': shape (64,), size 64
+[2025-09-28 22:12:11,387][root][INFO] - Server initial param 'model.features.10.conv.3.bias': shape (64,), size 64
+[2025-09-28 22:12:11,387][root][INFO] - Server initial param 'model.features.10.conv.3.running_mean': shape (64,), size 64
+[2025-09-28 22:12:11,387][root][INFO] - Server initial param 'model.features.10.conv.3.running_var': shape (64,), size 64
+[2025-09-28 22:12:11,388][root][INFO] - Server initial param 'model.features.10.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,388][root][INFO] - Server initial param 'model.features.11.conv.0.0.weight': shape (384, 64, 1, 1), size 24576
+[2025-09-28 22:12:11,388][root][INFO] - Server initial param 'model.features.11.conv.0.1.weight': shape (384,), size 384
+[2025-09-28 22:12:11,389][root][INFO] - Server initial param 'model.features.11.conv.0.1.bias': shape (384,), size 384
+[2025-09-28 22:12:11,389][root][INFO] - Server initial param 'model.features.11.conv.0.1.running_mean': shape (384,), size 384
+[2025-09-28 22:12:11,389][root][INFO] - Server initial param 'model.features.11.conv.0.1.running_var': shape (384,), size 384
+[2025-09-28 22:12:11,390][root][INFO] - Server initial param 'model.features.11.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,390][root][INFO] - Server initial param 'model.features.11.conv.1.0.weight': shape (384, 1, 3, 3), size 3456
+[2025-09-28 22:12:11,391][root][INFO] - Server initial param 'model.features.11.conv.1.1.weight': shape (384,), size 384
+[2025-09-28 22:12:11,391][root][INFO] - Server initial param 'model.features.11.conv.1.1.bias': shape (384,), size 384
+[2025-09-28 22:12:11,391][root][INFO] - Server initial param 'model.features.11.conv.1.1.running_mean': shape (384,), size 384
+[2025-09-28 22:12:11,392][root][INFO] - Server initial param 'model.features.11.conv.1.1.running_var': shape (384,), size 384
+[2025-09-28 22:12:11,392][root][INFO] - Server initial param 'model.features.11.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,394][root][INFO] - Server initial param 'model.features.11.conv.2.weight': shape (96, 384, 1, 1), size 36864
+[2025-09-28 22:12:11,394][root][INFO] - Server initial param 'model.features.11.conv.3.weight': shape (96,), size 96
+[2025-09-28 22:12:11,395][root][INFO] - Server initial param 'model.features.11.conv.3.bias': shape (96,), size 96
+[2025-09-28 22:12:11,395][root][INFO] - Server initial param 'model.features.11.conv.3.running_mean': shape (96,), size 96
+[2025-09-28 22:12:11,396][root][INFO] - Server initial param 'model.features.11.conv.3.running_var': shape (96,), size 96
+[2025-09-28 22:12:11,396][root][INFO] - Server initial param 'model.features.11.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,396][root][INFO] - Server initial param 'model.features.12.conv.0.0.weight': shape (576, 96, 1, 1), size 55296
+[2025-09-28 22:12:11,397][root][INFO] - Server initial param 'model.features.12.conv.0.1.weight': shape (576,), size 576
+[2025-09-28 22:12:11,397][root][INFO] - Server initial param 'model.features.12.conv.0.1.bias': shape (576,), size 576
+[2025-09-28 22:12:11,397][root][INFO] - Server initial param 'model.features.12.conv.0.1.running_mean': shape (576,), size 576
+[2025-09-28 22:12:11,398][root][INFO] - Server initial param 'model.features.12.conv.0.1.running_var': shape (576,), size 576
+[2025-09-28 22:12:11,398][root][INFO] - Server initial param 'model.features.12.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,398][root][INFO] - Server initial param 'model.features.12.conv.1.0.weight': shape (576, 1, 3, 3), size 5184
+[2025-09-28 22:12:11,399][root][INFO] - Server initial param 'model.features.12.conv.1.1.weight': shape (576,), size 576
+[2025-09-28 22:12:11,399][root][INFO] - Server initial param 'model.features.12.conv.1.1.bias': shape (576,), size 576
+[2025-09-28 22:12:11,399][root][INFO] - Server initial param 'model.features.12.conv.1.1.running_mean': shape (576,), size 576
+[2025-09-28 22:12:11,400][root][INFO] - Server initial param 'model.features.12.conv.1.1.running_var': shape (576,), size 576
+[2025-09-28 22:12:11,400][root][INFO] - Server initial param 'model.features.12.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,400][root][INFO] - Server initial param 'model.features.12.conv.2.weight': shape (96, 576, 1, 1), size 55296
+[2025-09-28 22:12:11,400][root][INFO] - Server initial param 'model.features.12.conv.3.weight': shape (96,), size 96
+[2025-09-28 22:12:11,401][root][INFO] - Server initial param 'model.features.12.conv.3.bias': shape (96,), size 96
+[2025-09-28 22:12:11,401][root][INFO] - Server initial param 'model.features.12.conv.3.running_mean': shape (96,), size 96
+[2025-09-28 22:12:11,401][root][INFO] - Server initial param 'model.features.12.conv.3.running_var': shape (96,), size 96
+[2025-09-28 22:12:11,402][root][INFO] - Server initial param 'model.features.12.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,402][root][INFO] - Server initial param 'model.features.13.conv.0.0.weight': shape (576, 96, 1, 1), size 55296
+[2025-09-28 22:12:11,402][root][INFO] - Server initial param 'model.features.13.conv.0.1.weight': shape (576,), size 576
+[2025-09-28 22:12:11,402][root][INFO] - Server initial param 'model.features.13.conv.0.1.bias': shape (576,), size 576
+[2025-09-28 22:12:11,403][root][INFO] - Server initial param 'model.features.13.conv.0.1.running_mean': shape (576,), size 576
+[2025-09-28 22:12:11,404][root][INFO] - Server initial param 'model.features.13.conv.0.1.running_var': shape (576,), size 576
+[2025-09-28 22:12:11,404][root][INFO] - Server initial param 'model.features.13.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,405][root][INFO] - Server initial param 'model.features.13.conv.1.0.weight': shape (576, 1, 3, 3), size 5184
+[2025-09-28 22:12:11,405][root][INFO] - Server initial param 'model.features.13.conv.1.1.weight': shape (576,), size 576
+[2025-09-28 22:12:11,406][root][INFO] - Server initial param 'model.features.13.conv.1.1.bias': shape (576,), size 576
+[2025-09-28 22:12:11,407][root][INFO] - Server initial param 'model.features.13.conv.1.1.running_mean': shape (576,), size 576
+[2025-09-28 22:12:11,407][root][INFO] - Server initial param 'model.features.13.conv.1.1.running_var': shape (576,), size 576
+[2025-09-28 22:12:11,408][root][INFO] - Server initial param 'model.features.13.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,409][root][INFO] - Server initial param 'model.features.13.conv.2.weight': shape (96, 576, 1, 1), size 55296
+[2025-09-28 22:12:11,409][root][INFO] - Server initial param 'model.features.13.conv.3.weight': shape (96,), size 96
+[2025-09-28 22:12:11,409][root][INFO] - Server initial param 'model.features.13.conv.3.bias': shape (96,), size 96
+[2025-09-28 22:12:11,410][root][INFO] - Server initial param 'model.features.13.conv.3.running_mean': shape (96,), size 96
+[2025-09-28 22:12:11,410][root][INFO] - Server initial param 'model.features.13.conv.3.running_var': shape (96,), size 96
+[2025-09-28 22:12:11,410][root][INFO] - Server initial param 'model.features.13.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,410][root][INFO] - Server initial param 'model.features.14.conv.0.0.weight': shape (576, 96, 1, 1), size 55296
+[2025-09-28 22:12:11,411][root][INFO] - Server initial param 'model.features.14.conv.0.1.weight': shape (576,), size 576
+[2025-09-28 22:12:11,411][root][INFO] - Server initial param 'model.features.14.conv.0.1.bias': shape (576,), size 576
+[2025-09-28 22:12:11,411][root][INFO] - Server initial param 'model.features.14.conv.0.1.running_mean': shape (576,), size 576
+[2025-09-28 22:12:11,412][root][INFO] - Server initial param 'model.features.14.conv.0.1.running_var': shape (576,), size 576
+[2025-09-28 22:12:11,412][root][INFO] - Server initial param 'model.features.14.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,412][root][INFO] - Server initial param 'model.features.14.conv.1.0.weight': shape (576, 1, 3, 3), size 5184
+[2025-09-28 22:12:11,413][root][INFO] - Server initial param 'model.features.14.conv.1.1.weight': shape (576,), size 576
+[2025-09-28 22:12:11,414][root][INFO] - Server initial param 'model.features.14.conv.1.1.bias': shape (576,), size 576
+[2025-09-28 22:12:11,415][root][INFO] - Server initial param 'model.features.14.conv.1.1.running_mean': shape (576,), size 576
+[2025-09-28 22:12:11,415][root][INFO] - Server initial param 'model.features.14.conv.1.1.running_var': shape (576,), size 576
+[2025-09-28 22:12:11,415][root][INFO] - Server initial param 'model.features.14.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,416][root][INFO] - Server initial param 'model.features.14.conv.2.weight': shape (160, 576, 1, 1), size 92160
+[2025-09-28 22:12:11,417][root][INFO] - Server initial param 'model.features.14.conv.3.weight': shape (160,), size 160
+[2025-09-28 22:12:11,417][root][INFO] - Server initial param 'model.features.14.conv.3.bias': shape (160,), size 160
+[2025-09-28 22:12:11,418][root][INFO] - Server initial param 'model.features.14.conv.3.running_mean': shape (160,), size 160
+[2025-09-28 22:12:11,418][root][INFO] - Server initial param 'model.features.14.conv.3.running_var': shape (160,), size 160
+[2025-09-28 22:12:11,418][root][INFO] - Server initial param 'model.features.14.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,419][root][INFO] - Server initial param 'model.features.15.conv.0.0.weight': shape (960, 160, 1, 1), size 153600
+[2025-09-28 22:12:11,420][root][INFO] - Server initial param 'model.features.15.conv.0.1.weight': shape (960,), size 960
+[2025-09-28 22:12:11,420][root][INFO] - Server initial param 'model.features.15.conv.0.1.bias': shape (960,), size 960
+[2025-09-28 22:12:11,420][root][INFO] - Server initial param 'model.features.15.conv.0.1.running_mean': shape (960,), size 960
+[2025-09-28 22:12:11,421][root][INFO] - Server initial param 'model.features.15.conv.0.1.running_var': shape (960,), size 960
+[2025-09-28 22:12:11,421][root][INFO] - Server initial param 'model.features.15.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,422][root][INFO] - Server initial param 'model.features.15.conv.1.0.weight': shape (960, 1, 3, 3), size 8640
+[2025-09-28 22:12:11,423][root][INFO] - Server initial param 'model.features.15.conv.1.1.weight': shape (960,), size 960
+[2025-09-28 22:12:11,424][root][INFO] - Server initial param 'model.features.15.conv.1.1.bias': shape (960,), size 960
+[2025-09-28 22:12:11,424][root][INFO] - Server initial param 'model.features.15.conv.1.1.running_mean': shape (960,), size 960
+[2025-09-28 22:12:11,425][root][INFO] - Server initial param 'model.features.15.conv.1.1.running_var': shape (960,), size 960
+[2025-09-28 22:12:11,425][root][INFO] - Server initial param 'model.features.15.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,426][root][INFO] - Server initial param 'model.features.15.conv.2.weight': shape (160, 960, 1, 1), size 153600
+[2025-09-28 22:12:11,426][root][INFO] - Server initial param 'model.features.15.conv.3.weight': shape (160,), size 160
+[2025-09-28 22:12:11,426][root][INFO] - Server initial param 'model.features.15.conv.3.bias': shape (160,), size 160
+[2025-09-28 22:12:11,427][root][INFO] - Server initial param 'model.features.15.conv.3.running_mean': shape (160,), size 160
+[2025-09-28 22:12:11,427][root][INFO] - Server initial param 'model.features.15.conv.3.running_var': shape (160,), size 160
+[2025-09-28 22:12:11,427][root][INFO] - Server initial param 'model.features.15.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,428][root][INFO] - Server initial param 'model.features.16.conv.0.0.weight': shape (960, 160, 1, 1), size 153600
+[2025-09-28 22:12:11,429][root][INFO] - Server initial param 'model.features.16.conv.0.1.weight': shape (960,), size 960
+[2025-09-28 22:12:11,429][root][INFO] - Server initial param 'model.features.16.conv.0.1.bias': shape (960,), size 960
+[2025-09-28 22:12:11,429][root][INFO] - Server initial param 'model.features.16.conv.0.1.running_mean': shape (960,), size 960
+[2025-09-28 22:12:11,430][root][INFO] - Server initial param 'model.features.16.conv.0.1.running_var': shape (960,), size 960
+[2025-09-28 22:12:11,430][root][INFO] - Server initial param 'model.features.16.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,431][root][INFO] - Server initial param 'model.features.16.conv.1.0.weight': shape (960, 1, 3, 3), size 8640
+[2025-09-28 22:12:11,432][root][INFO] - Server initial param 'model.features.16.conv.1.1.weight': shape (960,), size 960
+[2025-09-28 22:12:11,432][root][INFO] - Server initial param 'model.features.16.conv.1.1.bias': shape (960,), size 960
+[2025-09-28 22:12:11,433][root][INFO] - Server initial param 'model.features.16.conv.1.1.running_mean': shape (960,), size 960
+[2025-09-28 22:12:11,434][root][INFO] - Server initial param 'model.features.16.conv.1.1.running_var': shape (960,), size 960
+[2025-09-28 22:12:11,434][root][INFO] - Server initial param 'model.features.16.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,435][root][INFO] - Server initial param 'model.features.16.conv.2.weight': shape (160, 960, 1, 1), size 153600
+[2025-09-28 22:12:11,435][root][INFO] - Server initial param 'model.features.16.conv.3.weight': shape (160,), size 160
+[2025-09-28 22:12:11,435][root][INFO] - Server initial param 'model.features.16.conv.3.bias': shape (160,), size 160
+[2025-09-28 22:12:11,436][root][INFO] - Server initial param 'model.features.16.conv.3.running_mean': shape (160,), size 160
+[2025-09-28 22:12:11,436][root][INFO] - Server initial param 'model.features.16.conv.3.running_var': shape (160,), size 160
+[2025-09-28 22:12:11,437][root][INFO] - Server initial param 'model.features.16.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,437][root][INFO] - Server initial param 'model.features.17.conv.0.0.weight': shape (960, 160, 1, 1), size 153600
+[2025-09-28 22:12:11,438][root][INFO] - Server initial param 'model.features.17.conv.0.1.weight': shape (960,), size 960
+[2025-09-28 22:12:11,438][root][INFO] - Server initial param 'model.features.17.conv.0.1.bias': shape (960,), size 960
+[2025-09-28 22:12:11,439][root][INFO] - Server initial param 'model.features.17.conv.0.1.running_mean': shape (960,), size 960
+[2025-09-28 22:12:11,440][root][INFO] - Server initial param 'model.features.17.conv.0.1.running_var': shape (960,), size 960
+[2025-09-28 22:12:11,440][root][INFO] - Server initial param 'model.features.17.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,441][root][INFO] - Server initial param 'model.features.17.conv.1.0.weight': shape (960, 1, 3, 3), size 8640
+[2025-09-28 22:12:11,441][root][INFO] - Server initial param 'model.features.17.conv.1.1.weight': shape (960,), size 960
+[2025-09-28 22:12:11,442][root][INFO] - Server initial param 'model.features.17.conv.1.1.bias': shape (960,), size 960
+[2025-09-28 22:12:11,442][root][INFO] - Server initial param 'model.features.17.conv.1.1.running_mean': shape (960,), size 960
+[2025-09-28 22:12:11,442][root][INFO] - Server initial param 'model.features.17.conv.1.1.running_var': shape (960,), size 960
+[2025-09-28 22:12:11,443][root][INFO] - Server initial param 'model.features.17.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,445][root][INFO] - Server initial param 'model.features.17.conv.2.weight': shape (320, 960, 1, 1), size 307200
+[2025-09-28 22:12:11,446][root][INFO] - Server initial param 'model.features.17.conv.3.weight': shape (320,), size 320
+[2025-09-28 22:12:11,446][root][INFO] - Server initial param 'model.features.17.conv.3.bias': shape (320,), size 320
+[2025-09-28 22:12:11,447][root][INFO] - Server initial param 'model.features.17.conv.3.running_mean': shape (320,), size 320
+[2025-09-28 22:12:11,447][root][INFO] - Server initial param 'model.features.17.conv.3.running_var': shape (320,), size 320
+[2025-09-28 22:12:11,448][root][INFO] - Server initial param 'model.features.17.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,451][root][INFO] - Server initial param 'model.features.18.0.weight': shape (1280, 320, 1, 1), size 409600
+[2025-09-28 22:12:11,452][root][INFO] - Server initial param 'model.features.18.1.weight': shape (1280,), size 1280
+[2025-09-28 22:12:11,452][root][INFO] - Server initial param 'model.features.18.1.bias': shape (1280,), size 1280
+[2025-09-28 22:12:11,453][root][INFO] - Server initial param 'model.features.18.1.running_mean': shape (1280,), size 1280
+[2025-09-28 22:12:11,453][root][INFO] - Server initial param 'model.features.18.1.running_var': shape (1280,), size 1280
+[2025-09-28 22:12:11,454][root][INFO] - Server initial param 'model.features.18.1.num_batches_tracked': shape (), size 1
+[2025-09-28 22:12:11,454][root][INFO] - Server initial param 'model.classifier.1.weight': shape (30, 1280), size 38400
+[2025-09-28 22:12:11,455][root][INFO] - Server initial param 'model.classifier.1.bias': shape (30,), size 30
+[2025-09-28 22:12:11,641][root][INFO] - FlowerClient initialized with device cuda:0

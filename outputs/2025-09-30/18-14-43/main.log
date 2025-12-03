@@ -1,0 +1,26 @@
+[2025-09-30 18:14:43,340][root][INFO] - Preparing IID dataset for 10 clients with batch size 10 and validation ratio 0.1
+[2025-09-30 18:14:43,341][root][INFO] - Downloading CIFAR-10 dataset
+[2025-09-30 18:14:45,254][root][INFO] - CIFAR-10 dataset downloaded
+[2025-09-30 18:14:45,278][root][INFO] - Preparing data for client 0
+[2025-09-30 18:14:45,287][root][INFO] - Client 0: 4500 training samples, 500 validation samples
+[2025-09-30 18:14:45,287][root][INFO] - Preparing data for client 1
+[2025-09-30 18:14:45,289][root][INFO] - Client 1: 4500 training samples, 500 validation samples
+[2025-09-30 18:14:45,289][root][INFO] - Preparing data for client 2
+[2025-09-30 18:14:45,291][root][INFO] - Client 2: 4500 training samples, 500 validation samples
+[2025-09-30 18:14:45,291][root][INFO] - Preparing data for client 3
+[2025-09-30 18:14:45,293][root][INFO] - Client 3: 4500 training samples, 500 validation samples
+[2025-09-30 18:14:45,293][root][INFO] - Preparing data for client 4
+[2025-09-30 18:14:45,296][root][INFO] - Client 4: 4500 training samples, 500 validation samples
+[2025-09-30 18:14:45,296][root][INFO] - Preparing data for client 5
+[2025-09-30 18:14:45,298][root][INFO] - Client 5: 4500 training samples, 500 validation samples
+[2025-09-30 18:14:45,298][root][INFO] - Preparing data for client 6
+[2025-09-30 18:14:45,301][root][INFO] - Client 6: 4500 training samples, 500 validation samples
+[2025-09-30 18:14:45,303][root][INFO] - Preparing data for client 7
+[2025-09-30 18:14:45,306][root][INFO] - Client 7: 4500 training samples, 500 validation samples
+[2025-09-30 18:14:45,307][root][INFO] - Preparing data for client 8
+[2025-09-30 18:14:45,310][root][INFO] - Client 8: 4500 training samples, 500 validation samples
+[2025-09-30 18:14:45,311][root][INFO] - Preparing data for client 9
+[2025-09-30 18:14:45,313][root][INFO] - Client 9: 4500 training samples, 500 validation samples
+[2025-09-30 18:14:45,314][root][INFO] - Test dataset prepared
+[2025-09-30 18:15:46,197][root][INFO] - Starting evaluation
+[2025-09-30 18:15:47,147][root][INFO] - Test loss: nan, Accuracy: 0.110

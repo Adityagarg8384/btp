@@ -1,0 +1,1278 @@
+[2025-09-28 17:13:02,542][root][INFO] - Preparing IID dataset for 30 clients with batch size 30 and validation ratio 0.1
+[2025-09-28 17:13:02,542][root][INFO] - Downloading CIFAR-10 dataset
+[2025-09-28 17:13:03,983][root][INFO] - CIFAR-10 dataset downloaded
+[2025-09-28 17:13:04,002][root][INFO] - Preparing data for client 0
+[2025-09-28 17:13:04,004][root][INFO] - Client 0: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,005][root][INFO] - Preparing data for client 1
+[2025-09-28 17:13:04,006][root][INFO] - Client 1: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,006][root][INFO] - Preparing data for client 2
+[2025-09-28 17:13:04,007][root][INFO] - Client 2: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,014][root][INFO] - Preparing data for client 3
+[2025-09-28 17:13:04,015][root][INFO] - Client 3: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,016][root][INFO] - Preparing data for client 4
+[2025-09-28 17:13:04,017][root][INFO] - Client 4: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,018][root][INFO] - Preparing data for client 5
+[2025-09-28 17:13:04,018][root][INFO] - Client 5: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,019][root][INFO] - Preparing data for client 6
+[2025-09-28 17:13:04,020][root][INFO] - Client 6: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,020][root][INFO] - Preparing data for client 7
+[2025-09-28 17:13:04,021][root][INFO] - Client 7: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,022][root][INFO] - Preparing data for client 8
+[2025-09-28 17:13:04,023][root][INFO] - Client 8: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,024][root][INFO] - Preparing data for client 9
+[2025-09-28 17:13:04,025][root][INFO] - Client 9: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,025][root][INFO] - Preparing data for client 10
+[2025-09-28 17:13:04,026][root][INFO] - Client 10: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,027][root][INFO] - Preparing data for client 11
+[2025-09-28 17:13:04,028][root][INFO] - Client 11: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,028][root][INFO] - Preparing data for client 12
+[2025-09-28 17:13:04,028][root][INFO] - Client 12: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,029][root][INFO] - Preparing data for client 13
+[2025-09-28 17:13:04,030][root][INFO] - Client 13: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,030][root][INFO] - Preparing data for client 14
+[2025-09-28 17:13:04,031][root][INFO] - Client 14: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,032][root][INFO] - Preparing data for client 15
+[2025-09-28 17:13:04,033][root][INFO] - Client 15: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,033][root][INFO] - Preparing data for client 16
+[2025-09-28 17:13:04,034][root][INFO] - Client 16: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,035][root][INFO] - Preparing data for client 17
+[2025-09-28 17:13:04,036][root][INFO] - Client 17: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,036][root][INFO] - Preparing data for client 18
+[2025-09-28 17:13:04,037][root][INFO] - Client 18: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,037][root][INFO] - Preparing data for client 19
+[2025-09-28 17:13:04,039][root][INFO] - Client 19: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,040][root][INFO] - Preparing data for client 20
+[2025-09-28 17:13:04,041][root][INFO] - Client 20: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,041][root][INFO] - Preparing data for client 21
+[2025-09-28 17:13:04,042][root][INFO] - Client 21: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,043][root][INFO] - Preparing data for client 22
+[2025-09-28 17:13:04,044][root][INFO] - Client 22: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,044][root][INFO] - Preparing data for client 23
+[2025-09-28 17:13:04,045][root][INFO] - Client 23: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,045][root][INFO] - Preparing data for client 24
+[2025-09-28 17:13:04,046][root][INFO] - Client 24: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,046][root][INFO] - Preparing data for client 25
+[2025-09-28 17:13:04,048][root][INFO] - Client 25: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,048][root][INFO] - Preparing data for client 26
+[2025-09-28 17:13:04,049][root][INFO] - Client 26: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,050][root][INFO] - Preparing data for client 27
+[2025-09-28 17:13:04,050][root][INFO] - Client 27: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,051][root][INFO] - Preparing data for client 28
+[2025-09-28 17:13:04,052][root][INFO] - Client 28: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,052][root][INFO] - Preparing data for client 29
+[2025-09-28 17:13:04,053][root][INFO] - Client 29: 1494 training samples, 166 validation samples
+[2025-09-28 17:13:04,057][root][INFO] - Test dataset prepared
+[2025-09-28 17:13:04,241][root][INFO] - Server initial param 'model.features.0.0.weight': shape (32, 3, 3, 3), size 864
+[2025-09-28 17:13:04,241][root][INFO] - Server initial param 'model.features.0.1.weight': shape (32,), size 32
+[2025-09-28 17:13:04,241][root][INFO] - Server initial param 'model.features.0.1.bias': shape (32,), size 32
+[2025-09-28 17:13:04,242][root][INFO] - Server initial param 'model.features.0.1.running_mean': shape (32,), size 32
+[2025-09-28 17:13:04,242][root][INFO] - Server initial param 'model.features.0.1.running_var': shape (32,), size 32
+[2025-09-28 17:13:04,242][root][INFO] - Server initial param 'model.features.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,242][root][INFO] - Server initial param 'model.features.1.conv.0.0.weight': shape (32, 1, 3, 3), size 288
+[2025-09-28 17:13:04,243][root][INFO] - Server initial param 'model.features.1.conv.0.1.weight': shape (32,), size 32
+[2025-09-28 17:13:04,243][root][INFO] - Server initial param 'model.features.1.conv.0.1.bias': shape (32,), size 32
+[2025-09-28 17:13:04,243][root][INFO] - Server initial param 'model.features.1.conv.0.1.running_mean': shape (32,), size 32
+[2025-09-28 17:13:04,243][root][INFO] - Server initial param 'model.features.1.conv.0.1.running_var': shape (32,), size 32
+[2025-09-28 17:13:04,243][root][INFO] - Server initial param 'model.features.1.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,244][root][INFO] - Server initial param 'model.features.1.conv.1.weight': shape (16, 32, 1, 1), size 512
+[2025-09-28 17:13:04,244][root][INFO] - Server initial param 'model.features.1.conv.2.weight': shape (16,), size 16
+[2025-09-28 17:13:04,244][root][INFO] - Server initial param 'model.features.1.conv.2.bias': shape (16,), size 16
+[2025-09-28 17:13:04,244][root][INFO] - Server initial param 'model.features.1.conv.2.running_mean': shape (16,), size 16
+[2025-09-28 17:13:04,244][root][INFO] - Server initial param 'model.features.1.conv.2.running_var': shape (16,), size 16
+[2025-09-28 17:13:04,245][root][INFO] - Server initial param 'model.features.1.conv.2.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,245][root][INFO] - Server initial param 'model.features.2.conv.0.0.weight': shape (96, 16, 1, 1), size 1536
+[2025-09-28 17:13:04,245][root][INFO] - Server initial param 'model.features.2.conv.0.1.weight': shape (96,), size 96
+[2025-09-28 17:13:04,245][root][INFO] - Server initial param 'model.features.2.conv.0.1.bias': shape (96,), size 96
+[2025-09-28 17:13:04,245][root][INFO] - Server initial param 'model.features.2.conv.0.1.running_mean': shape (96,), size 96
+[2025-09-28 17:13:04,246][root][INFO] - Server initial param 'model.features.2.conv.0.1.running_var': shape (96,), size 96
+[2025-09-28 17:13:04,246][root][INFO] - Server initial param 'model.features.2.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,246][root][INFO] - Server initial param 'model.features.2.conv.1.0.weight': shape (96, 1, 3, 3), size 864
+[2025-09-28 17:13:04,246][root][INFO] - Server initial param 'model.features.2.conv.1.1.weight': shape (96,), size 96
+[2025-09-28 17:13:04,246][root][INFO] - Server initial param 'model.features.2.conv.1.1.bias': shape (96,), size 96
+[2025-09-28 17:13:04,246][root][INFO] - Server initial param 'model.features.2.conv.1.1.running_mean': shape (96,), size 96
+[2025-09-28 17:13:04,246][root][INFO] - Server initial param 'model.features.2.conv.1.1.running_var': shape (96,), size 96
+[2025-09-28 17:13:04,247][root][INFO] - Server initial param 'model.features.2.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,247][root][INFO] - Server initial param 'model.features.2.conv.2.weight': shape (24, 96, 1, 1), size 2304
+[2025-09-28 17:13:04,247][root][INFO] - Server initial param 'model.features.2.conv.3.weight': shape (24,), size 24
+[2025-09-28 17:13:04,247][root][INFO] - Server initial param 'model.features.2.conv.3.bias': shape (24,), size 24
+[2025-09-28 17:13:04,247][root][INFO] - Server initial param 'model.features.2.conv.3.running_mean': shape (24,), size 24
+[2025-09-28 17:13:04,247][root][INFO] - Server initial param 'model.features.2.conv.3.running_var': shape (24,), size 24
+[2025-09-28 17:13:04,247][root][INFO] - Server initial param 'model.features.2.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,248][root][INFO] - Server initial param 'model.features.3.conv.0.0.weight': shape (144, 24, 1, 1), size 3456
+[2025-09-28 17:13:04,248][root][INFO] - Server initial param 'model.features.3.conv.0.1.weight': shape (144,), size 144
+[2025-09-28 17:13:04,248][root][INFO] - Server initial param 'model.features.3.conv.0.1.bias': shape (144,), size 144
+[2025-09-28 17:13:04,248][root][INFO] - Server initial param 'model.features.3.conv.0.1.running_mean': shape (144,), size 144
+[2025-09-28 17:13:04,248][root][INFO] - Server initial param 'model.features.3.conv.0.1.running_var': shape (144,), size 144
+[2025-09-28 17:13:04,248][root][INFO] - Server initial param 'model.features.3.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,248][root][INFO] - Server initial param 'model.features.3.conv.1.0.weight': shape (144, 1, 3, 3), size 1296
+[2025-09-28 17:13:04,248][root][INFO] - Server initial param 'model.features.3.conv.1.1.weight': shape (144,), size 144
+[2025-09-28 17:13:04,248][root][INFO] - Server initial param 'model.features.3.conv.1.1.bias': shape (144,), size 144
+[2025-09-28 17:13:04,249][root][INFO] - Server initial param 'model.features.3.conv.1.1.running_mean': shape (144,), size 144
+[2025-09-28 17:13:04,249][root][INFO] - Server initial param 'model.features.3.conv.1.1.running_var': shape (144,), size 144
+[2025-09-28 17:13:04,249][root][INFO] - Server initial param 'model.features.3.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,249][root][INFO] - Server initial param 'model.features.3.conv.2.weight': shape (24, 144, 1, 1), size 3456
+[2025-09-28 17:13:04,249][root][INFO] - Server initial param 'model.features.3.conv.3.weight': shape (24,), size 24
+[2025-09-28 17:13:04,249][root][INFO] - Server initial param 'model.features.3.conv.3.bias': shape (24,), size 24
+[2025-09-28 17:13:04,249][root][INFO] - Server initial param 'model.features.3.conv.3.running_mean': shape (24,), size 24
+[2025-09-28 17:13:04,249][root][INFO] - Server initial param 'model.features.3.conv.3.running_var': shape (24,), size 24
+[2025-09-28 17:13:04,250][root][INFO] - Server initial param 'model.features.3.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,250][root][INFO] - Server initial param 'model.features.4.conv.0.0.weight': shape (144, 24, 1, 1), size 3456
+[2025-09-28 17:13:04,250][root][INFO] - Server initial param 'model.features.4.conv.0.1.weight': shape (144,), size 144
+[2025-09-28 17:13:04,250][root][INFO] - Server initial param 'model.features.4.conv.0.1.bias': shape (144,), size 144
+[2025-09-28 17:13:04,250][root][INFO] - Server initial param 'model.features.4.conv.0.1.running_mean': shape (144,), size 144
+[2025-09-28 17:13:04,250][root][INFO] - Server initial param 'model.features.4.conv.0.1.running_var': shape (144,), size 144
+[2025-09-28 17:13:04,251][root][INFO] - Server initial param 'model.features.4.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,251][root][INFO] - Server initial param 'model.features.4.conv.1.0.weight': shape (144, 1, 3, 3), size 1296
+[2025-09-28 17:13:04,251][root][INFO] - Server initial param 'model.features.4.conv.1.1.weight': shape (144,), size 144
+[2025-09-28 17:13:04,252][root][INFO] - Server initial param 'model.features.4.conv.1.1.bias': shape (144,), size 144
+[2025-09-28 17:13:04,252][root][INFO] - Server initial param 'model.features.4.conv.1.1.running_mean': shape (144,), size 144
+[2025-09-28 17:13:04,252][root][INFO] - Server initial param 'model.features.4.conv.1.1.running_var': shape (144,), size 144
+[2025-09-28 17:13:04,252][root][INFO] - Server initial param 'model.features.4.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,252][root][INFO] - Server initial param 'model.features.4.conv.2.weight': shape (32, 144, 1, 1), size 4608
+[2025-09-28 17:13:04,253][root][INFO] - Server initial param 'model.features.4.conv.3.weight': shape (32,), size 32
+[2025-09-28 17:13:04,253][root][INFO] - Server initial param 'model.features.4.conv.3.bias': shape (32,), size 32
+[2025-09-28 17:13:04,253][root][INFO] - Server initial param 'model.features.4.conv.3.running_mean': shape (32,), size 32
+[2025-09-28 17:13:04,253][root][INFO] - Server initial param 'model.features.4.conv.3.running_var': shape (32,), size 32
+[2025-09-28 17:13:04,253][root][INFO] - Server initial param 'model.features.4.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,254][root][INFO] - Server initial param 'model.features.5.conv.0.0.weight': shape (192, 32, 1, 1), size 6144
+[2025-09-28 17:13:04,254][root][INFO] - Server initial param 'model.features.5.conv.0.1.weight': shape (192,), size 192
+[2025-09-28 17:13:04,254][root][INFO] - Server initial param 'model.features.5.conv.0.1.bias': shape (192,), size 192
+[2025-09-28 17:13:04,254][root][INFO] - Server initial param 'model.features.5.conv.0.1.running_mean': shape (192,), size 192
+[2025-09-28 17:13:04,254][root][INFO] - Server initial param 'model.features.5.conv.0.1.running_var': shape (192,), size 192
+[2025-09-28 17:13:04,254][root][INFO] - Server initial param 'model.features.5.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,255][root][INFO] - Server initial param 'model.features.5.conv.1.0.weight': shape (192, 1, 3, 3), size 1728
+[2025-09-28 17:13:04,255][root][INFO] - Server initial param 'model.features.5.conv.1.1.weight': shape (192,), size 192
+[2025-09-28 17:13:04,255][root][INFO] - Server initial param 'model.features.5.conv.1.1.bias': shape (192,), size 192
+[2025-09-28 17:13:04,255][root][INFO] - Server initial param 'model.features.5.conv.1.1.running_mean': shape (192,), size 192
+[2025-09-28 17:13:04,255][root][INFO] - Server initial param 'model.features.5.conv.1.1.running_var': shape (192,), size 192
+[2025-09-28 17:13:04,255][root][INFO] - Server initial param 'model.features.5.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,256][root][INFO] - Server initial param 'model.features.5.conv.2.weight': shape (32, 192, 1, 1), size 6144
+[2025-09-28 17:13:04,256][root][INFO] - Server initial param 'model.features.5.conv.3.weight': shape (32,), size 32
+[2025-09-28 17:13:04,256][root][INFO] - Server initial param 'model.features.5.conv.3.bias': shape (32,), size 32
+[2025-09-28 17:13:04,256][root][INFO] - Server initial param 'model.features.5.conv.3.running_mean': shape (32,), size 32
+[2025-09-28 17:13:04,257][root][INFO] - Server initial param 'model.features.5.conv.3.running_var': shape (32,), size 32
+[2025-09-28 17:13:04,257][root][INFO] - Server initial param 'model.features.5.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,257][root][INFO] - Server initial param 'model.features.6.conv.0.0.weight': shape (192, 32, 1, 1), size 6144
+[2025-09-28 17:13:04,258][root][INFO] - Server initial param 'model.features.6.conv.0.1.weight': shape (192,), size 192
+[2025-09-28 17:13:04,258][root][INFO] - Server initial param 'model.features.6.conv.0.1.bias': shape (192,), size 192
+[2025-09-28 17:13:04,258][root][INFO] - Server initial param 'model.features.6.conv.0.1.running_mean': shape (192,), size 192
+[2025-09-28 17:13:04,258][root][INFO] - Server initial param 'model.features.6.conv.0.1.running_var': shape (192,), size 192
+[2025-09-28 17:13:04,258][root][INFO] - Server initial param 'model.features.6.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,259][root][INFO] - Server initial param 'model.features.6.conv.1.0.weight': shape (192, 1, 3, 3), size 1728
+[2025-09-28 17:13:04,259][root][INFO] - Server initial param 'model.features.6.conv.1.1.weight': shape (192,), size 192
+[2025-09-28 17:13:04,259][root][INFO] - Server initial param 'model.features.6.conv.1.1.bias': shape (192,), size 192
+[2025-09-28 17:13:04,259][root][INFO] - Server initial param 'model.features.6.conv.1.1.running_mean': shape (192,), size 192
+[2025-09-28 17:13:04,259][root][INFO] - Server initial param 'model.features.6.conv.1.1.running_var': shape (192,), size 192
+[2025-09-28 17:13:04,260][root][INFO] - Server initial param 'model.features.6.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,260][root][INFO] - Server initial param 'model.features.6.conv.2.weight': shape (32, 192, 1, 1), size 6144
+[2025-09-28 17:13:04,260][root][INFO] - Server initial param 'model.features.6.conv.3.weight': shape (32,), size 32
+[2025-09-28 17:13:04,260][root][INFO] - Server initial param 'model.features.6.conv.3.bias': shape (32,), size 32
+[2025-09-28 17:13:04,260][root][INFO] - Server initial param 'model.features.6.conv.3.running_mean': shape (32,), size 32
+[2025-09-28 17:13:04,261][root][INFO] - Server initial param 'model.features.6.conv.3.running_var': shape (32,), size 32
+[2025-09-28 17:13:04,261][root][INFO] - Server initial param 'model.features.6.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,261][root][INFO] - Server initial param 'model.features.7.conv.0.0.weight': shape (192, 32, 1, 1), size 6144
+[2025-09-28 17:13:04,261][root][INFO] - Server initial param 'model.features.7.conv.0.1.weight': shape (192,), size 192
+[2025-09-28 17:13:04,262][root][INFO] - Server initial param 'model.features.7.conv.0.1.bias': shape (192,), size 192
+[2025-09-28 17:13:04,262][root][INFO] - Server initial param 'model.features.7.conv.0.1.running_mean': shape (192,), size 192
+[2025-09-28 17:13:04,262][root][INFO] - Server initial param 'model.features.7.conv.0.1.running_var': shape (192,), size 192
+[2025-09-28 17:13:04,262][root][INFO] - Server initial param 'model.features.7.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,262][root][INFO] - Server initial param 'model.features.7.conv.1.0.weight': shape (192, 1, 3, 3), size 1728
+[2025-09-28 17:13:04,262][root][INFO] - Server initial param 'model.features.7.conv.1.1.weight': shape (192,), size 192
+[2025-09-28 17:13:04,263][root][INFO] - Server initial param 'model.features.7.conv.1.1.bias': shape (192,), size 192
+[2025-09-28 17:13:04,263][root][INFO] - Server initial param 'model.features.7.conv.1.1.running_mean': shape (192,), size 192
+[2025-09-28 17:13:04,263][root][INFO] - Server initial param 'model.features.7.conv.1.1.running_var': shape (192,), size 192
+[2025-09-28 17:13:04,263][root][INFO] - Server initial param 'model.features.7.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,263][root][INFO] - Server initial param 'model.features.7.conv.2.weight': shape (64, 192, 1, 1), size 12288
+[2025-09-28 17:13:04,263][root][INFO] - Server initial param 'model.features.7.conv.3.weight': shape (64,), size 64
+[2025-09-28 17:13:04,264][root][INFO] - Server initial param 'model.features.7.conv.3.bias': shape (64,), size 64
+[2025-09-28 17:13:04,264][root][INFO] - Server initial param 'model.features.7.conv.3.running_mean': shape (64,), size 64
+[2025-09-28 17:13:04,264][root][INFO] - Server initial param 'model.features.7.conv.3.running_var': shape (64,), size 64
+[2025-09-28 17:13:04,264][root][INFO] - Server initial param 'model.features.7.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,265][root][INFO] - Server initial param 'model.features.8.conv.0.0.weight': shape (384, 64, 1, 1), size 24576
+[2025-09-28 17:13:04,265][root][INFO] - Server initial param 'model.features.8.conv.0.1.weight': shape (384,), size 384
+[2025-09-28 17:13:04,265][root][INFO] - Server initial param 'model.features.8.conv.0.1.bias': shape (384,), size 384
+[2025-09-28 17:13:04,265][root][INFO] - Server initial param 'model.features.8.conv.0.1.running_mean': shape (384,), size 384
+[2025-09-28 17:13:04,265][root][INFO] - Server initial param 'model.features.8.conv.0.1.running_var': shape (384,), size 384
+[2025-09-28 17:13:04,266][root][INFO] - Server initial param 'model.features.8.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,266][root][INFO] - Server initial param 'model.features.8.conv.1.0.weight': shape (384, 1, 3, 3), size 3456
+[2025-09-28 17:13:04,266][root][INFO] - Server initial param 'model.features.8.conv.1.1.weight': shape (384,), size 384
+[2025-09-28 17:13:04,266][root][INFO] - Server initial param 'model.features.8.conv.1.1.bias': shape (384,), size 384
+[2025-09-28 17:13:04,266][root][INFO] - Server initial param 'model.features.8.conv.1.1.running_mean': shape (384,), size 384
+[2025-09-28 17:13:04,266][root][INFO] - Server initial param 'model.features.8.conv.1.1.running_var': shape (384,), size 384
+[2025-09-28 17:13:04,266][root][INFO] - Server initial param 'model.features.8.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,267][root][INFO] - Server initial param 'model.features.8.conv.2.weight': shape (64, 384, 1, 1), size 24576
+[2025-09-28 17:13:04,267][root][INFO] - Server initial param 'model.features.8.conv.3.weight': shape (64,), size 64
+[2025-09-28 17:13:04,267][root][INFO] - Server initial param 'model.features.8.conv.3.bias': shape (64,), size 64
+[2025-09-28 17:13:04,267][root][INFO] - Server initial param 'model.features.8.conv.3.running_mean': shape (64,), size 64
+[2025-09-28 17:13:04,267][root][INFO] - Server initial param 'model.features.8.conv.3.running_var': shape (64,), size 64
+[2025-09-28 17:13:04,267][root][INFO] - Server initial param 'model.features.8.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,267][root][INFO] - Server initial param 'model.features.9.conv.0.0.weight': shape (384, 64, 1, 1), size 24576
+[2025-09-28 17:13:04,267][root][INFO] - Server initial param 'model.features.9.conv.0.1.weight': shape (384,), size 384
+[2025-09-28 17:13:04,268][root][INFO] - Server initial param 'model.features.9.conv.0.1.bias': shape (384,), size 384
+[2025-09-28 17:13:04,268][root][INFO] - Server initial param 'model.features.9.conv.0.1.running_mean': shape (384,), size 384
+[2025-09-28 17:13:04,268][root][INFO] - Server initial param 'model.features.9.conv.0.1.running_var': shape (384,), size 384
+[2025-09-28 17:13:04,268][root][INFO] - Server initial param 'model.features.9.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,268][root][INFO] - Server initial param 'model.features.9.conv.1.0.weight': shape (384, 1, 3, 3), size 3456
+[2025-09-28 17:13:04,268][root][INFO] - Server initial param 'model.features.9.conv.1.1.weight': shape (384,), size 384
+[2025-09-28 17:13:04,268][root][INFO] - Server initial param 'model.features.9.conv.1.1.bias': shape (384,), size 384
+[2025-09-28 17:13:04,268][root][INFO] - Server initial param 'model.features.9.conv.1.1.running_mean': shape (384,), size 384
+[2025-09-28 17:13:04,268][root][INFO] - Server initial param 'model.features.9.conv.1.1.running_var': shape (384,), size 384
+[2025-09-28 17:13:04,269][root][INFO] - Server initial param 'model.features.9.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,269][root][INFO] - Server initial param 'model.features.9.conv.2.weight': shape (64, 384, 1, 1), size 24576
+[2025-09-28 17:13:04,269][root][INFO] - Server initial param 'model.features.9.conv.3.weight': shape (64,), size 64
+[2025-09-28 17:13:04,269][root][INFO] - Server initial param 'model.features.9.conv.3.bias': shape (64,), size 64
+[2025-09-28 17:13:04,269][root][INFO] - Server initial param 'model.features.9.conv.3.running_mean': shape (64,), size 64
+[2025-09-28 17:13:04,269][root][INFO] - Server initial param 'model.features.9.conv.3.running_var': shape (64,), size 64
+[2025-09-28 17:13:04,269][root][INFO] - Server initial param 'model.features.9.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,269][root][INFO] - Server initial param 'model.features.10.conv.0.0.weight': shape (384, 64, 1, 1), size 24576
+[2025-09-28 17:13:04,270][root][INFO] - Server initial param 'model.features.10.conv.0.1.weight': shape (384,), size 384
+[2025-09-28 17:13:04,270][root][INFO] - Server initial param 'model.features.10.conv.0.1.bias': shape (384,), size 384
+[2025-09-28 17:13:04,270][root][INFO] - Server initial param 'model.features.10.conv.0.1.running_mean': shape (384,), size 384
+[2025-09-28 17:13:04,270][root][INFO] - Server initial param 'model.features.10.conv.0.1.running_var': shape (384,), size 384
+[2025-09-28 17:13:04,270][root][INFO] - Server initial param 'model.features.10.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,270][root][INFO] - Server initial param 'model.features.10.conv.1.0.weight': shape (384, 1, 3, 3), size 3456
+[2025-09-28 17:13:04,270][root][INFO] - Server initial param 'model.features.10.conv.1.1.weight': shape (384,), size 384
+[2025-09-28 17:13:04,270][root][INFO] - Server initial param 'model.features.10.conv.1.1.bias': shape (384,), size 384
+[2025-09-28 17:13:04,271][root][INFO] - Server initial param 'model.features.10.conv.1.1.running_mean': shape (384,), size 384
+[2025-09-28 17:13:04,271][root][INFO] - Server initial param 'model.features.10.conv.1.1.running_var': shape (384,), size 384
+[2025-09-28 17:13:04,271][root][INFO] - Server initial param 'model.features.10.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,271][root][INFO] - Server initial param 'model.features.10.conv.2.weight': shape (64, 384, 1, 1), size 24576
+[2025-09-28 17:13:04,271][root][INFO] - Server initial param 'model.features.10.conv.3.weight': shape (64,), size 64
+[2025-09-28 17:13:04,271][root][INFO] - Server initial param 'model.features.10.conv.3.bias': shape (64,), size 64
+[2025-09-28 17:13:04,271][root][INFO] - Server initial param 'model.features.10.conv.3.running_mean': shape (64,), size 64
+[2025-09-28 17:13:04,272][root][INFO] - Server initial param 'model.features.10.conv.3.running_var': shape (64,), size 64
+[2025-09-28 17:13:04,272][root][INFO] - Server initial param 'model.features.10.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,272][root][INFO] - Server initial param 'model.features.11.conv.0.0.weight': shape (384, 64, 1, 1), size 24576
+[2025-09-28 17:13:04,272][root][INFO] - Server initial param 'model.features.11.conv.0.1.weight': shape (384,), size 384
+[2025-09-28 17:13:04,272][root][INFO] - Server initial param 'model.features.11.conv.0.1.bias': shape (384,), size 384
+[2025-09-28 17:13:04,272][root][INFO] - Server initial param 'model.features.11.conv.0.1.running_mean': shape (384,), size 384
+[2025-09-28 17:13:04,273][root][INFO] - Server initial param 'model.features.11.conv.0.1.running_var': shape (384,), size 384
+[2025-09-28 17:13:04,273][root][INFO] - Server initial param 'model.features.11.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,273][root][INFO] - Server initial param 'model.features.11.conv.1.0.weight': shape (384, 1, 3, 3), size 3456
+[2025-09-28 17:13:04,274][root][INFO] - Server initial param 'model.features.11.conv.1.1.weight': shape (384,), size 384
+[2025-09-28 17:13:04,274][root][INFO] - Server initial param 'model.features.11.conv.1.1.bias': shape (384,), size 384
+[2025-09-28 17:13:04,274][root][INFO] - Server initial param 'model.features.11.conv.1.1.running_mean': shape (384,), size 384
+[2025-09-28 17:13:04,274][root][INFO] - Server initial param 'model.features.11.conv.1.1.running_var': shape (384,), size 384
+[2025-09-28 17:13:04,275][root][INFO] - Server initial param 'model.features.11.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,275][root][INFO] - Server initial param 'model.features.11.conv.2.weight': shape (96, 384, 1, 1), size 36864
+[2025-09-28 17:13:04,275][root][INFO] - Server initial param 'model.features.11.conv.3.weight': shape (96,), size 96
+[2025-09-28 17:13:04,275][root][INFO] - Server initial param 'model.features.11.conv.3.bias': shape (96,), size 96
+[2025-09-28 17:13:04,275][root][INFO] - Server initial param 'model.features.11.conv.3.running_mean': shape (96,), size 96
+[2025-09-28 17:13:04,275][root][INFO] - Server initial param 'model.features.11.conv.3.running_var': shape (96,), size 96
+[2025-09-28 17:13:04,276][root][INFO] - Server initial param 'model.features.11.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,276][root][INFO] - Server initial param 'model.features.12.conv.0.0.weight': shape (576, 96, 1, 1), size 55296
+[2025-09-28 17:13:04,276][root][INFO] - Server initial param 'model.features.12.conv.0.1.weight': shape (576,), size 576
+[2025-09-28 17:13:04,276][root][INFO] - Server initial param 'model.features.12.conv.0.1.bias': shape (576,), size 576
+[2025-09-28 17:13:04,276][root][INFO] - Server initial param 'model.features.12.conv.0.1.running_mean': shape (576,), size 576
+[2025-09-28 17:13:04,276][root][INFO] - Server initial param 'model.features.12.conv.0.1.running_var': shape (576,), size 576
+[2025-09-28 17:13:04,276][root][INFO] - Server initial param 'model.features.12.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,276][root][INFO] - Server initial param 'model.features.12.conv.1.0.weight': shape (576, 1, 3, 3), size 5184
+[2025-09-28 17:13:04,277][root][INFO] - Server initial param 'model.features.12.conv.1.1.weight': shape (576,), size 576
+[2025-09-28 17:13:04,277][root][INFO] - Server initial param 'model.features.12.conv.1.1.bias': shape (576,), size 576
+[2025-09-28 17:13:04,277][root][INFO] - Server initial param 'model.features.12.conv.1.1.running_mean': shape (576,), size 576
+[2025-09-28 17:13:04,277][root][INFO] - Server initial param 'model.features.12.conv.1.1.running_var': shape (576,), size 576
+[2025-09-28 17:13:04,277][root][INFO] - Server initial param 'model.features.12.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,277][root][INFO] - Server initial param 'model.features.12.conv.2.weight': shape (96, 576, 1, 1), size 55296
+[2025-09-28 17:13:04,277][root][INFO] - Server initial param 'model.features.12.conv.3.weight': shape (96,), size 96
+[2025-09-28 17:13:04,278][root][INFO] - Server initial param 'model.features.12.conv.3.bias': shape (96,), size 96
+[2025-09-28 17:13:04,278][root][INFO] - Server initial param 'model.features.12.conv.3.running_mean': shape (96,), size 96
+[2025-09-28 17:13:04,278][root][INFO] - Server initial param 'model.features.12.conv.3.running_var': shape (96,), size 96
+[2025-09-28 17:13:04,278][root][INFO] - Server initial param 'model.features.12.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,278][root][INFO] - Server initial param 'model.features.13.conv.0.0.weight': shape (576, 96, 1, 1), size 55296
+[2025-09-28 17:13:04,278][root][INFO] - Server initial param 'model.features.13.conv.0.1.weight': shape (576,), size 576
+[2025-09-28 17:13:04,278][root][INFO] - Server initial param 'model.features.13.conv.0.1.bias': shape (576,), size 576
+[2025-09-28 17:13:04,278][root][INFO] - Server initial param 'model.features.13.conv.0.1.running_mean': shape (576,), size 576
+[2025-09-28 17:13:04,278][root][INFO] - Server initial param 'model.features.13.conv.0.1.running_var': shape (576,), size 576
+[2025-09-28 17:13:04,279][root][INFO] - Server initial param 'model.features.13.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,279][root][INFO] - Server initial param 'model.features.13.conv.1.0.weight': shape (576, 1, 3, 3), size 5184
+[2025-09-28 17:13:04,279][root][INFO] - Server initial param 'model.features.13.conv.1.1.weight': shape (576,), size 576
+[2025-09-28 17:13:04,279][root][INFO] - Server initial param 'model.features.13.conv.1.1.bias': shape (576,), size 576
+[2025-09-28 17:13:04,279][root][INFO] - Server initial param 'model.features.13.conv.1.1.running_mean': shape (576,), size 576
+[2025-09-28 17:13:04,279][root][INFO] - Server initial param 'model.features.13.conv.1.1.running_var': shape (576,), size 576
+[2025-09-28 17:13:04,280][root][INFO] - Server initial param 'model.features.13.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,280][root][INFO] - Server initial param 'model.features.13.conv.2.weight': shape (96, 576, 1, 1), size 55296
+[2025-09-28 17:13:04,280][root][INFO] - Server initial param 'model.features.13.conv.3.weight': shape (96,), size 96
+[2025-09-28 17:13:04,280][root][INFO] - Server initial param 'model.features.13.conv.3.bias': shape (96,), size 96
+[2025-09-28 17:13:04,280][root][INFO] - Server initial param 'model.features.13.conv.3.running_mean': shape (96,), size 96
+[2025-09-28 17:13:04,281][root][INFO] - Server initial param 'model.features.13.conv.3.running_var': shape (96,), size 96
+[2025-09-28 17:13:04,281][root][INFO] - Server initial param 'model.features.13.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,281][root][INFO] - Server initial param 'model.features.14.conv.0.0.weight': shape (576, 96, 1, 1), size 55296
+[2025-09-28 17:13:04,281][root][INFO] - Server initial param 'model.features.14.conv.0.1.weight': shape (576,), size 576
+[2025-09-28 17:13:04,282][root][INFO] - Server initial param 'model.features.14.conv.0.1.bias': shape (576,), size 576
+[2025-09-28 17:13:04,282][root][INFO] - Server initial param 'model.features.14.conv.0.1.running_mean': shape (576,), size 576
+[2025-09-28 17:13:04,282][root][INFO] - Server initial param 'model.features.14.conv.0.1.running_var': shape (576,), size 576
+[2025-09-28 17:13:04,282][root][INFO] - Server initial param 'model.features.14.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,283][root][INFO] - Server initial param 'model.features.14.conv.1.0.weight': shape (576, 1, 3, 3), size 5184
+[2025-09-28 17:13:04,283][root][INFO] - Server initial param 'model.features.14.conv.1.1.weight': shape (576,), size 576
+[2025-09-28 17:13:04,283][root][INFO] - Server initial param 'model.features.14.conv.1.1.bias': shape (576,), size 576
+[2025-09-28 17:13:04,283][root][INFO] - Server initial param 'model.features.14.conv.1.1.running_mean': shape (576,), size 576
+[2025-09-28 17:13:04,283][root][INFO] - Server initial param 'model.features.14.conv.1.1.running_var': shape (576,), size 576
+[2025-09-28 17:13:04,283][root][INFO] - Server initial param 'model.features.14.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,284][root][INFO] - Server initial param 'model.features.14.conv.2.weight': shape (160, 576, 1, 1), size 92160
+[2025-09-28 17:13:04,284][root][INFO] - Server initial param 'model.features.14.conv.3.weight': shape (160,), size 160
+[2025-09-28 17:13:04,284][root][INFO] - Server initial param 'model.features.14.conv.3.bias': shape (160,), size 160
+[2025-09-28 17:13:04,284][root][INFO] - Server initial param 'model.features.14.conv.3.running_mean': shape (160,), size 160
+[2025-09-28 17:13:04,284][root][INFO] - Server initial param 'model.features.14.conv.3.running_var': shape (160,), size 160
+[2025-09-28 17:13:04,284][root][INFO] - Server initial param 'model.features.14.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,285][root][INFO] - Server initial param 'model.features.15.conv.0.0.weight': shape (960, 160, 1, 1), size 153600
+[2025-09-28 17:13:04,285][root][INFO] - Server initial param 'model.features.15.conv.0.1.weight': shape (960,), size 960
+[2025-09-28 17:13:04,285][root][INFO] - Server initial param 'model.features.15.conv.0.1.bias': shape (960,), size 960
+[2025-09-28 17:13:04,285][root][INFO] - Server initial param 'model.features.15.conv.0.1.running_mean': shape (960,), size 960
+[2025-09-28 17:13:04,286][root][INFO] - Server initial param 'model.features.15.conv.0.1.running_var': shape (960,), size 960
+[2025-09-28 17:13:04,286][root][INFO] - Server initial param 'model.features.15.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,286][root][INFO] - Server initial param 'model.features.15.conv.1.0.weight': shape (960, 1, 3, 3), size 8640
+[2025-09-28 17:13:04,286][root][INFO] - Server initial param 'model.features.15.conv.1.1.weight': shape (960,), size 960
+[2025-09-28 17:13:04,286][root][INFO] - Server initial param 'model.features.15.conv.1.1.bias': shape (960,), size 960
+[2025-09-28 17:13:04,286][root][INFO] - Server initial param 'model.features.15.conv.1.1.running_mean': shape (960,), size 960
+[2025-09-28 17:13:04,286][root][INFO] - Server initial param 'model.features.15.conv.1.1.running_var': shape (960,), size 960
+[2025-09-28 17:13:04,287][root][INFO] - Server initial param 'model.features.15.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,287][root][INFO] - Server initial param 'model.features.15.conv.2.weight': shape (160, 960, 1, 1), size 153600
+[2025-09-28 17:13:04,287][root][INFO] - Server initial param 'model.features.15.conv.3.weight': shape (160,), size 160
+[2025-09-28 17:13:04,287][root][INFO] - Server initial param 'model.features.15.conv.3.bias': shape (160,), size 160
+[2025-09-28 17:13:04,288][root][INFO] - Server initial param 'model.features.15.conv.3.running_mean': shape (160,), size 160
+[2025-09-28 17:13:04,288][root][INFO] - Server initial param 'model.features.15.conv.3.running_var': shape (160,), size 160
+[2025-09-28 17:13:04,288][root][INFO] - Server initial param 'model.features.15.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,288][root][INFO] - Server initial param 'model.features.16.conv.0.0.weight': shape (960, 160, 1, 1), size 153600
+[2025-09-28 17:13:04,288][root][INFO] - Server initial param 'model.features.16.conv.0.1.weight': shape (960,), size 960
+[2025-09-28 17:13:04,288][root][INFO] - Server initial param 'model.features.16.conv.0.1.bias': shape (960,), size 960
+[2025-09-28 17:13:04,289][root][INFO] - Server initial param 'model.features.16.conv.0.1.running_mean': shape (960,), size 960
+[2025-09-28 17:13:04,289][root][INFO] - Server initial param 'model.features.16.conv.0.1.running_var': shape (960,), size 960
+[2025-09-28 17:13:04,289][root][INFO] - Server initial param 'model.features.16.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,289][root][INFO] - Server initial param 'model.features.16.conv.1.0.weight': shape (960, 1, 3, 3), size 8640
+[2025-09-28 17:13:04,289][root][INFO] - Server initial param 'model.features.16.conv.1.1.weight': shape (960,), size 960
+[2025-09-28 17:13:04,289][root][INFO] - Server initial param 'model.features.16.conv.1.1.bias': shape (960,), size 960
+[2025-09-28 17:13:04,290][root][INFO] - Server initial param 'model.features.16.conv.1.1.running_mean': shape (960,), size 960
+[2025-09-28 17:13:04,290][root][INFO] - Server initial param 'model.features.16.conv.1.1.running_var': shape (960,), size 960
+[2025-09-28 17:13:04,290][root][INFO] - Server initial param 'model.features.16.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,290][root][INFO] - Server initial param 'model.features.16.conv.2.weight': shape (160, 960, 1, 1), size 153600
+[2025-09-28 17:13:04,291][root][INFO] - Server initial param 'model.features.16.conv.3.weight': shape (160,), size 160
+[2025-09-28 17:13:04,291][root][INFO] - Server initial param 'model.features.16.conv.3.bias': shape (160,), size 160
+[2025-09-28 17:13:04,291][root][INFO] - Server initial param 'model.features.16.conv.3.running_mean': shape (160,), size 160
+[2025-09-28 17:13:04,291][root][INFO] - Server initial param 'model.features.16.conv.3.running_var': shape (160,), size 160
+[2025-09-28 17:13:04,292][root][INFO] - Server initial param 'model.features.16.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,292][root][INFO] - Server initial param 'model.features.17.conv.0.0.weight': shape (960, 160, 1, 1), size 153600
+[2025-09-28 17:13:04,292][root][INFO] - Server initial param 'model.features.17.conv.0.1.weight': shape (960,), size 960
+[2025-09-28 17:13:04,292][root][INFO] - Server initial param 'model.features.17.conv.0.1.bias': shape (960,), size 960
+[2025-09-28 17:13:04,292][root][INFO] - Server initial param 'model.features.17.conv.0.1.running_mean': shape (960,), size 960
+[2025-09-28 17:13:04,293][root][INFO] - Server initial param 'model.features.17.conv.0.1.running_var': shape (960,), size 960
+[2025-09-28 17:13:04,293][root][INFO] - Server initial param 'model.features.17.conv.0.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,293][root][INFO] - Server initial param 'model.features.17.conv.1.0.weight': shape (960, 1, 3, 3), size 8640
+[2025-09-28 17:13:04,293][root][INFO] - Server initial param 'model.features.17.conv.1.1.weight': shape (960,), size 960
+[2025-09-28 17:13:04,293][root][INFO] - Server initial param 'model.features.17.conv.1.1.bias': shape (960,), size 960
+[2025-09-28 17:13:04,293][root][INFO] - Server initial param 'model.features.17.conv.1.1.running_mean': shape (960,), size 960
+[2025-09-28 17:13:04,293][root][INFO] - Server initial param 'model.features.17.conv.1.1.running_var': shape (960,), size 960
+[2025-09-28 17:13:04,293][root][INFO] - Server initial param 'model.features.17.conv.1.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,294][root][INFO] - Server initial param 'model.features.17.conv.2.weight': shape (320, 960, 1, 1), size 307200
+[2025-09-28 17:13:04,294][root][INFO] - Server initial param 'model.features.17.conv.3.weight': shape (320,), size 320
+[2025-09-28 17:13:04,295][root][INFO] - Server initial param 'model.features.17.conv.3.bias': shape (320,), size 320
+[2025-09-28 17:13:04,295][root][INFO] - Server initial param 'model.features.17.conv.3.running_mean': shape (320,), size 320
+[2025-09-28 17:13:04,295][root][INFO] - Server initial param 'model.features.17.conv.3.running_var': shape (320,), size 320
+[2025-09-28 17:13:04,295][root][INFO] - Server initial param 'model.features.17.conv.3.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,296][root][INFO] - Server initial param 'model.features.18.0.weight': shape (1280, 320, 1, 1), size 409600
+[2025-09-28 17:13:04,297][root][INFO] - Server initial param 'model.features.18.1.weight': shape (1280,), size 1280
+[2025-09-28 17:13:04,297][root][INFO] - Server initial param 'model.features.18.1.bias': shape (1280,), size 1280
+[2025-09-28 17:13:04,297][root][INFO] - Server initial param 'model.features.18.1.running_mean': shape (1280,), size 1280
+[2025-09-28 17:13:04,298][root][INFO] - Server initial param 'model.features.18.1.running_var': shape (1280,), size 1280
+[2025-09-28 17:13:04,298][root][INFO] - Server initial param 'model.features.18.1.num_batches_tracked': shape (), size 1
+[2025-09-28 17:13:04,298][root][INFO] - Server initial param 'model.classifier.1.weight': shape (30, 1280), size 38400
+[2025-09-28 17:13:04,298][root][INFO] - Server initial param 'model.classifier.1.bias': shape (30,), size 30
+[2025-09-28 17:13:04,413][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:04,443][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:04,475][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:06,520][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:06,551][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:06,580][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:08,645][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:08,677][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:08,708][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:10,712][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:10,747][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:10,786][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:12,646][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:12,685][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:12,717][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:14,468][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:14,497][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:14,527][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:16,260][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:16,308][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:16,339][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:18,127][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:18,155][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:18,186][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:19,891][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:19,919][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:19,951][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:21,694][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:21,721][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:21,761][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:23,511][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:23,541][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:23,647][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:25,337][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:25,365][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:25,396][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:27,145][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:27,173][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:27,214][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:28,938][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:28,967][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:28,999][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:30,734][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:30,765][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:30,802][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:32,743][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:32,774][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:32,809][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:34,877][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:34,907][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:34,938][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:36,796][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:36,824][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:36,854][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:38,684][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:38,712][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:38,742][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:40,588][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:40,617][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:40,649][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:43,636][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:43,687][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:43,750][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:45,674][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:45,701][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:45,731][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:47,691][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:47,722][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:47,756][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:49,755][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:49,783][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:49,816][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:51,787][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:51,814][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:51,846][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:53,826][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:53,856][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:53,889][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:55,628][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:55,657][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:55,688][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:57,408][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:57,438][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:57,470][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:59,205][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:13:59,235][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:13:59,267][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:01,046][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:01,087][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:01,119][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:03,804][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:03,835][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:03,875][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:05,596][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:05,623][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:05,653][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:07,523][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:07,549][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:07,580][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:09,333][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:09,366][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:09,395][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:11,200][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:11,226][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:11,256][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:12,949][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:13,047][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:13,074][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:14,748][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:14,774][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:14,805][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:16,777][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:16,805][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:16,835][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:19,102][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:19,131][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:19,183][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:21,424][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:21,455][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:21,501][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:23,788][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:23,817][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:23,849][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:26,046][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:26,089][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:26,124][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:28,047][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:28,074][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:28,111][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:29,980][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:30,013][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:30,048][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:31,979][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:32,006][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:32,045][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:34,604][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:34,658][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:34,715][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:36,851][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:36,878][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:36,929][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:38,963][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:38,994][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:39,030][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:41,096][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:41,126][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:41,163][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:43,215][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:43,244][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:43,288][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:45,362][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:45,391][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:45,426][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:47,473][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:47,513][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:47,546][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:49,759][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:49,788][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:49,827][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:51,857][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:51,887][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:51,920][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:54,065][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:54,095][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:54,137][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:56,219][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:56,247][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:56,284][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:58,574][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:14:58,606][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:14:58,652][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:00,963][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:00,991][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:01,022][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:02,940][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:02,969][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:03,003][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:04,862][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:04,890][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:04,921][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:08,089][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:08,152][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:08,226][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:10,155][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:10,182][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:10,214][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:12,035][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:12,062][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:12,095][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:14,027][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:14,054][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:14,085][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:16,041][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:16,076][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:16,104][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:18,308][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:18,335][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:18,367][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:20,180][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:20,208][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:20,246][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:22,576][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:22,612][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:22,651][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:24,890][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:24,966][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:25,042][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:27,252][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:27,284][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:27,320][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:29,323][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:29,358][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:29,399][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:32,000][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:32,046][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:32,077][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:34,567][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:34,604][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:34,658][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:36,980][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:37,027][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:37,076][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:39,891][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:39,949][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:39,992][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:42,625][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:42,655][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:42,688][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:44,750][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:44,780][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:44,816][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:47,088][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:47,139][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:47,191][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:49,858][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:49,890][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:49,921][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:51,847][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:51,876][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:51,914][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:54,074][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:54,113][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:54,148][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:56,170][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:56,201][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:56,245][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:58,213][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:15:58,242][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:15:58,277][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:00,292][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:00,322][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:00,357][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:02,352][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:02,380][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:02,411][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:04,858][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:04,886][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:04,928][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:07,136][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:07,171][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:07,211][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:09,340][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:09,369][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:09,415][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:11,437][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:11,469][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:11,502][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:13,409][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:13,447][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:13,479][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:16,549][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:16,577][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:16,610][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:18,628][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:18,657][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:18,687][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:20,628][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:20,662][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:20,696][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:22,694][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:22,724][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:22,756][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:25,151][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:25,180][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:25,215][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:27,409][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:27,445][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:27,485][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:29,676][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:29,712][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:29,753][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:32,164][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:32,210][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:32,247][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:34,834][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:34,870][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:34,904][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:37,495][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:37,536][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:37,583][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:39,999][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:40,038][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:40,101][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:42,168][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:42,198][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:42,231][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:44,163][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:44,191][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:44,223][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:46,125][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:46,155][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:46,185][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:48,077][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:48,105][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:48,145][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:50,103][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:50,131][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:50,162][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:52,070][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:52,098][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:52,127][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:54,006][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:54,035][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:54,064][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:55,984][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:56,013][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:56,045][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:57,960][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:57,988][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:58,022][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:59,929][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:16:59,958][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:16:59,990][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:01,916][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:01,949][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:01,982][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:03,881][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:03,910][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:03,941][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:05,872][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:05,902][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:05,933][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:07,821][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:07,868][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:07,932][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:09,830][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:09,858][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:09,889][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:11,816][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:11,844][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:11,884][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:13,723][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:13,751][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:13,780][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:15,691][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:15,719][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:15,749][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:17,620][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:17,649][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:17,678][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:20,643][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:20,685][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:20,714][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:22,630][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:22,659][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:22,688][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:24,831][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:24,934][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:24,965][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:26,936][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:26,965][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:26,996][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:28,943][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:28,972][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:29,004][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:30,893][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:30,923][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:30,955][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:32,853][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:32,882][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:32,914][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:34,811][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:34,842][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:34,877][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:36,829][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:36,860][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:36,892][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:38,824][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:38,851][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:38,887][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:40,761][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:40,788][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:40,820][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:42,678][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:42,705][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:42,735][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:44,563][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:44,593][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:44,623][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:46,496][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:46,527][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:46,558][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:48,429][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:48,459][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:48,492][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:50,306][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:50,336][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:50,370][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:52,183][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:52,214][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:52,244][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:54,245][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:54,276][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:54,331][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:56,624][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:56,653][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:56,687][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:58,861][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:17:58,893][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:17:58,925][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:00,838][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:00,866][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:00,897][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:02,759][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:02,789][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:02,822][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:04,749][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:04,787][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:04,818][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:07,070][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:07,103][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:07,144][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:09,179][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:09,206][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:09,239][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:11,111][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:11,144][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:11,175][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:13,031][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:13,065][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:13,102][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:15,200][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:15,228][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:15,264][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:17,279][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:17,311][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:17,363][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:20,117][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:20,152][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:20,190][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:24,010][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:24,054][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:24,097][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:26,561][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:26,597][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:26,646][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:28,570][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:28,598][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:28,632][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:30,402][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:30,511][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:30,546][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:33,188][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:33,217][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:33,256][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:35,567][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:35,596][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:35,628][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:37,429][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:37,479][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:37,554][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:39,800][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:39,828][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:39,863][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:41,798][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:41,828][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:41,865][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:44,072][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:44,114][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:44,175][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:46,287][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:46,320][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:46,354][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:48,301][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:48,334][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:48,365][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:50,336][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:50,363][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:50,401][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:52,515][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:52,545][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:52,578][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:54,890][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:54,939][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:54,985][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:57,535][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:57,566][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:57,601][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:59,585][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:18:59,614][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:18:59,651][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:01,590][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:01,620][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:01,655][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:04,155][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:04,195][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:04,242][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:06,834][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:06,869][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:06,902][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:08,901][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:08,941][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:08,981][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:11,016][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:11,079][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:11,126][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:13,269][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:13,303][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:13,333][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:15,277][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:15,307][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:15,340][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:17,656][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:17,685][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:17,718][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:19,868][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:19,911][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:19,969][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:22,028][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:22,062][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:22,101][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:23,894][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:23,923][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:23,950][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:25,817][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:25,845][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:25,874][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:27,642][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:27,672][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:27,713][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:30,556][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:30,587][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:30,618][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:32,570][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:32,596][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:32,627][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:34,470][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:34,498][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:34,529][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:36,401][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:36,428][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:36,456][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:38,284][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:38,390][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:38,420][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:40,206][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:40,233][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:40,262][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:42,043][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:42,073][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:42,102][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:44,179][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:44,208][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:44,239][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:46,349][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:46,380][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:46,412][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:48,526][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:48,573][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:48,614][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:50,865][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:50,905][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:50,941][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:53,371][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:53,403][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:53,436][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:55,889][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:55,936][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:56,003][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:59,048][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:19:59,097][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:19:59,139][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:02,132][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:20:02,170][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:02,210][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:04,521][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:20:04,565][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:04,618][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:07,217][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:20:07,253][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:07,286][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:10,611][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:20:10,802][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:10,884][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:13,939][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:20:14,135][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:14,275][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:17,432][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:20:17,618][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:17,712][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:20,955][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:20:21,112][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:21,243][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:24,389][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:20:24,434][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:24,511][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:27,513][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:20:27,562][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:27,613][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:30,109][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:20:30,141][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:30,175][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:32,379][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:20:32,413][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:32,447][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:34,732][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:20:34,763][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:34,796][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:37,201][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:20:37,232][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:37,263][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:39,498][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:20:39,531][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:39,573][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:42,836][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:20:43,019][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:43,084][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:46,143][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:20:46,325][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:46,440][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:55,306][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:20:55,366][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:55,403][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:57,974][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:20:58,012][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:20:58,051][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:00,396][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:21:00,434][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:00,476][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:02,749][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:21:02,785][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:02,827][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:05,752][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:21:05,800][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:05,852][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:08,109][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:21:08,142][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:08,173][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:10,749][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:21:10,934][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:11,046][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:14,323][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:21:14,509][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:14,643][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:17,762][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:21:17,955][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:18,045][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:21,491][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:21:21,685][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:21,794][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:25,243][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:21:25,436][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:25,483][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:28,204][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:21:28,237][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:28,268][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:30,586][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:21:30,623][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:30,665][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:32,976][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:21:33,021][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:33,056][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:35,476][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:21:35,523][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:35,571][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:37,832][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:21:37,864][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:37,901][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:40,249][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:21:40,282][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:40,321][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:43,494][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:21:43,688][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:43,778][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:47,134][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:21:47,319][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:47,464][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:50,955][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:21:50,997][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:51,177][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:54,799][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:21:54,914][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:55,108][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:58,654][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:21:58,693][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:21:58,735][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:01,452][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:22:01,492][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:01,537][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:04,192][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:22:04,229][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:04,270][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:07,114][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:22:07,158][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:07,202][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:09,989][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:22:10,024][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:10,066][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:13,292][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:22:13,332][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:13,374][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:17,041][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:22:17,226][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:17,328][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:20,605][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:22:20,787][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:20,900][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:24,078][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:22:24,257][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:24,361][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:31,685][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:22:31,728][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:31,779][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:34,417][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:22:34,458][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:34,497][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:37,070][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:22:37,109][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:37,141][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:39,638][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:22:39,692][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:39,735][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:42,290][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:22:42,328][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:42,370][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:44,794][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:22:44,832][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:44,869][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:47,397][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:22:47,591][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:47,674][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:50,980][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:22:51,230][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:51,434][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:54,694][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:22:54,879][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:22:54,974][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:23:01,942][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:23:02,074][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:23:02,209][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:23:09,138][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:23:09,334][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:23:09,525][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:23:16,624][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:23:16,733][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:23:16,866][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:23:23,967][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:23:24,127][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:23:24,304][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:23:29,205][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:23:29,285][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:23:29,370][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:23:35,808][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:23:35,954][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:23:36,053][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:23:43,935][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:23:44,026][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:23:44,141][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:23:50,721][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:23:50,756][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:23:50,791][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:23:58,718][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:23:58,976][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:23:59,229][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:07,955][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:24:08,314][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:08,615][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:16,602][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:24:16,852][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:17,068][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:22,481][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:24:22,520][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:22,563][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:25,099][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:24:25,128][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:25,158][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:27,561][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:24:27,600][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:27,633][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:30,122][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:24:30,158][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:30,198][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:32,777][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:24:32,854][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:33,034][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:36,202][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:24:36,389][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:36,591][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:40,328][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:24:40,413][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:40,612][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:46,061][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:24:46,333][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:46,646][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:53,903][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:24:54,012][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:24:54,176][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:00,424][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:25:00,464][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:00,503][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:06,280][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:25:06,343][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:06,390][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:09,914][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:25:10,624][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:10,690][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:14,978][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:25:15,085][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:15,280][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:19,067][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:25:19,252][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:19,342][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:22,937][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:25:23,126][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:23,258][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:26,831][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:25:26,918][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:27,107][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:30,284][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:25:30,324][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:30,365][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:33,007][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:25:33,046][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:33,085][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:35,772][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:25:35,828][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:35,883][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:38,626][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:25:38,664][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:38,709][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:41,263][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:25:41,295][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:41,329][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:43,814][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:25:43,852][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:43,890][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:47,364][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:25:47,556][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:47,657][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:51,259][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:25:51,356][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:51,548][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:55,563][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:25:55,646][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:55,834][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:59,472][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:25:59,550][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:25:59,747][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:02,951][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:26:03,001][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:03,042][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:05,959][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:26:06,043][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:06,129][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:08,922][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:26:08,966][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:09,017][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:11,926][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:26:12,071][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:12,176][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:18,828][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:26:18,964][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:19,069][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:25,136][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:26:25,221][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:25,324][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:32,222][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:26:32,450][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:32,708][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:39,761][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:26:40,114][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:40,503][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:46,553][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:26:46,629][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:46,717][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:50,889][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:26:50,923][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:50,962][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:53,326][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:26:53,363][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:53,399][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:55,723][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:26:55,761][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:55,796][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:58,122][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:26:58,155][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:26:58,189][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:27:00,472][root][INFO] - FlowerClient initialized with device cuda:0
+[2025-09-28 17:27:00,505][root][INFO] - Model parameters set (robust loader).
+[2025-09-28 17:27:00,541][root][INFO] - Model parameters set (robust loader).

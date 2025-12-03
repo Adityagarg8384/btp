@@ -1,0 +1,584 @@
+[2025-09-27 17:27:33,222][root][INFO] - Preparing IID dataset for 30 clients with batch size 30 and validation ratio 0.1
+[2025-09-27 17:27:33,222][root][INFO] - Downloading CIFAR-10 dataset
+[2025-09-27 17:27:34,718][root][INFO] - CIFAR-10 dataset downloaded
+[2025-09-27 17:27:34,737][root][INFO] - Preparing data for client 0
+[2025-09-27 17:27:34,737][root][INFO] - Client 0: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,738][root][INFO] - Preparing data for client 1
+[2025-09-27 17:27:34,738][root][INFO] - Client 1: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,739][root][INFO] - Preparing data for client 2
+[2025-09-27 17:27:34,739][root][INFO] - Client 2: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,745][root][INFO] - Preparing data for client 3
+[2025-09-27 17:27:34,747][root][INFO] - Client 3: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,747][root][INFO] - Preparing data for client 4
+[2025-09-27 17:27:34,748][root][INFO] - Client 4: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,748][root][INFO] - Preparing data for client 5
+[2025-09-27 17:27:34,749][root][INFO] - Client 5: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,749][root][INFO] - Preparing data for client 6
+[2025-09-27 17:27:34,750][root][INFO] - Client 6: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,750][root][INFO] - Preparing data for client 7
+[2025-09-27 17:27:34,751][root][INFO] - Client 7: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,751][root][INFO] - Preparing data for client 8
+[2025-09-27 17:27:34,752][root][INFO] - Client 8: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,752][root][INFO] - Preparing data for client 9
+[2025-09-27 17:27:34,753][root][INFO] - Client 9: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,753][root][INFO] - Preparing data for client 10
+[2025-09-27 17:27:34,755][root][INFO] - Client 10: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,756][root][INFO] - Preparing data for client 11
+[2025-09-27 17:27:34,757][root][INFO] - Client 11: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,757][root][INFO] - Preparing data for client 12
+[2025-09-27 17:27:34,758][root][INFO] - Client 12: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,758][root][INFO] - Preparing data for client 13
+[2025-09-27 17:27:34,759][root][INFO] - Client 13: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,759][root][INFO] - Preparing data for client 14
+[2025-09-27 17:27:34,760][root][INFO] - Client 14: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,760][root][INFO] - Preparing data for client 15
+[2025-09-27 17:27:34,760][root][INFO] - Client 15: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,761][root][INFO] - Preparing data for client 16
+[2025-09-27 17:27:34,763][root][INFO] - Client 16: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,763][root][INFO] - Preparing data for client 17
+[2025-09-27 17:27:34,764][root][INFO] - Client 17: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,764][root][INFO] - Preparing data for client 18
+[2025-09-27 17:27:34,765][root][INFO] - Client 18: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,765][root][INFO] - Preparing data for client 19
+[2025-09-27 17:27:34,766][root][INFO] - Client 19: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,766][root][INFO] - Preparing data for client 20
+[2025-09-27 17:27:34,767][root][INFO] - Client 20: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,767][root][INFO] - Preparing data for client 21
+[2025-09-27 17:27:34,768][root][INFO] - Client 21: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,768][root][INFO] - Preparing data for client 22
+[2025-09-27 17:27:34,769][root][INFO] - Client 22: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,769][root][INFO] - Preparing data for client 23
+[2025-09-27 17:27:34,770][root][INFO] - Client 23: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,770][root][INFO] - Preparing data for client 24
+[2025-09-27 17:27:34,771][root][INFO] - Client 24: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,771][root][INFO] - Preparing data for client 25
+[2025-09-27 17:27:34,773][root][INFO] - Client 25: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,773][root][INFO] - Preparing data for client 26
+[2025-09-27 17:27:34,774][root][INFO] - Client 26: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,774][root][INFO] - Preparing data for client 27
+[2025-09-27 17:27:34,775][root][INFO] - Client 27: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,775][root][INFO] - Preparing data for client 28
+[2025-09-27 17:27:34,776][root][INFO] - Client 28: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,776][root][INFO] - Preparing data for client 29
+[2025-09-27 17:27:34,777][root][INFO] - Client 29: 1494 training samples, 166 validation samples
+[2025-09-27 17:27:34,780][root][INFO] - Test dataset prepared
+[2025-09-27 17:27:34,785][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:34,785][root][INFO] - Model parameters set
+[2025-09-27 17:27:34,786][root][INFO] - Model parameters set
+[2025-09-27 17:27:34,786][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:35,280][root][INFO] - Finished training
+[2025-09-27 17:27:35,284][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:35,285][root][INFO] - Model parameters set
+[2025-09-27 17:27:35,285][root][INFO] - Model parameters set
+[2025-09-27 17:27:35,285][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:35,784][root][INFO] - Finished training
+[2025-09-27 17:27:35,787][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:35,787][root][INFO] - Model parameters set
+[2025-09-27 17:27:35,788][root][INFO] - Model parameters set
+[2025-09-27 17:27:35,788][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:36,269][root][INFO] - Finished training
+[2025-09-27 17:27:36,272][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:36,273][root][INFO] - Model parameters set
+[2025-09-27 17:27:36,273][root][INFO] - Model parameters set
+[2025-09-27 17:27:36,273][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:36,745][root][INFO] - Finished training
+[2025-09-27 17:27:36,748][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:36,748][root][INFO] - Model parameters set
+[2025-09-27 17:27:36,749][root][INFO] - Model parameters set
+[2025-09-27 17:27:36,749][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:37,226][root][INFO] - Finished training
+[2025-09-27 17:27:37,230][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:37,230][root][INFO] - Model parameters set
+[2025-09-27 17:27:37,231][root][INFO] - Model parameters set
+[2025-09-27 17:27:37,231][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:37,717][root][INFO] - Finished training
+[2025-09-27 17:27:37,720][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:37,721][root][INFO] - Model parameters set
+[2025-09-27 17:27:37,721][root][INFO] - Model parameters set
+[2025-09-27 17:27:37,722][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:38,203][root][INFO] - Finished training
+[2025-09-27 17:27:38,206][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:38,206][root][INFO] - Model parameters set
+[2025-09-27 17:27:38,207][root][INFO] - Model parameters set
+[2025-09-27 17:27:38,207][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:38,681][root][INFO] - Finished training
+[2025-09-27 17:27:38,684][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:38,685][root][INFO] - Model parameters set
+[2025-09-27 17:27:38,686][root][INFO] - Model parameters set
+[2025-09-27 17:27:38,686][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:39,155][root][INFO] - Finished training
+[2025-09-27 17:27:39,158][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:39,158][root][INFO] - Model parameters set
+[2025-09-27 17:27:39,159][root][INFO] - Model parameters set
+[2025-09-27 17:27:39,159][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:39,632][root][INFO] - Finished training
+[2025-09-27 17:27:39,637][root][INFO] - Starting evaluation
+[2025-09-27 17:27:39,701][root][INFO] - Test loss: 20.420, Accuracy: 0.000
+[2025-09-27 17:27:39,702][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:39,703][root][INFO] - Model parameters set
+[2025-09-27 17:27:39,703][root][INFO] - Model parameters set
+[2025-09-27 17:27:39,703][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:40,185][root][INFO] - Finished training
+[2025-09-27 17:27:40,189][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:40,189][root][INFO] - Model parameters set
+[2025-09-27 17:27:40,190][root][INFO] - Model parameters set
+[2025-09-27 17:27:40,190][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:40,652][root][INFO] - Finished training
+[2025-09-27 17:27:40,656][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:40,657][root][INFO] - Model parameters set
+[2025-09-27 17:27:40,657][root][INFO] - Model parameters set
+[2025-09-27 17:27:40,657][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:41,120][root][INFO] - Finished training
+[2025-09-27 17:27:41,125][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:41,126][root][INFO] - Model parameters set
+[2025-09-27 17:27:41,126][root][INFO] - Model parameters set
+[2025-09-27 17:27:41,126][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:41,701][root][INFO] - Finished training
+[2025-09-27 17:27:41,706][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:41,707][root][INFO] - Model parameters set
+[2025-09-27 17:27:41,707][root][INFO] - Model parameters set
+[2025-09-27 17:27:41,708][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:42,309][root][INFO] - Finished training
+[2025-09-27 17:27:42,316][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:42,317][root][INFO] - Model parameters set
+[2025-09-27 17:27:42,317][root][INFO] - Model parameters set
+[2025-09-27 17:27:42,318][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:42,911][root][INFO] - Finished training
+[2025-09-27 17:27:42,914][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:42,915][root][INFO] - Model parameters set
+[2025-09-27 17:27:42,915][root][INFO] - Model parameters set
+[2025-09-27 17:27:42,915][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:43,612][root][INFO] - Finished training
+[2025-09-27 17:27:43,619][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:43,622][root][INFO] - Model parameters set
+[2025-09-27 17:27:43,622][root][INFO] - Model parameters set
+[2025-09-27 17:27:43,622][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:44,123][root][INFO] - Finished training
+[2025-09-27 17:27:44,127][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:44,128][root][INFO] - Model parameters set
+[2025-09-27 17:27:44,128][root][INFO] - Model parameters set
+[2025-09-27 17:27:44,129][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:44,695][root][INFO] - Finished training
+[2025-09-27 17:27:44,701][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:44,702][root][INFO] - Model parameters set
+[2025-09-27 17:27:44,702][root][INFO] - Model parameters set
+[2025-09-27 17:27:44,703][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:45,205][root][INFO] - Finished training
+[2025-09-27 17:27:45,211][root][INFO] - Starting evaluation
+[2025-09-27 17:27:45,275][root][INFO] - Test loss: 20.420, Accuracy: 0.000
+[2025-09-27 17:27:45,277][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:45,277][root][INFO] - Model parameters set
+[2025-09-27 17:27:45,278][root][INFO] - Model parameters set
+[2025-09-27 17:27:45,278][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:45,774][root][INFO] - Finished training
+[2025-09-27 17:27:45,778][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:45,778][root][INFO] - Model parameters set
+[2025-09-27 17:27:45,779][root][INFO] - Model parameters set
+[2025-09-27 17:27:45,779][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:46,274][root][INFO] - Finished training
+[2025-09-27 17:27:46,278][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:46,278][root][INFO] - Model parameters set
+[2025-09-27 17:27:46,279][root][INFO] - Model parameters set
+[2025-09-27 17:27:46,279][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:46,799][root][INFO] - Finished training
+[2025-09-27 17:27:46,803][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:46,804][root][INFO] - Model parameters set
+[2025-09-27 17:27:46,804][root][INFO] - Model parameters set
+[2025-09-27 17:27:46,804][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:47,337][root][INFO] - Finished training
+[2025-09-27 17:27:47,340][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:47,341][root][INFO] - Model parameters set
+[2025-09-27 17:27:47,341][root][INFO] - Model parameters set
+[2025-09-27 17:27:47,341][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:47,788][root][INFO] - Finished training
+[2025-09-27 17:27:47,792][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:47,793][root][INFO] - Model parameters set
+[2025-09-27 17:27:47,793][root][INFO] - Model parameters set
+[2025-09-27 17:27:47,793][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:48,271][root][INFO] - Finished training
+[2025-09-27 17:27:48,274][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:48,275][root][INFO] - Model parameters set
+[2025-09-27 17:27:48,276][root][INFO] - Model parameters set
+[2025-09-27 17:27:48,276][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:48,735][root][INFO] - Finished training
+[2025-09-27 17:27:48,739][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:48,740][root][INFO] - Model parameters set
+[2025-09-27 17:27:48,740][root][INFO] - Model parameters set
+[2025-09-27 17:27:48,740][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:49,211][root][INFO] - Finished training
+[2025-09-27 17:27:49,214][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:49,215][root][INFO] - Model parameters set
+[2025-09-27 17:27:49,215][root][INFO] - Model parameters set
+[2025-09-27 17:27:49,216][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:49,670][root][INFO] - Finished training
+[2025-09-27 17:27:49,674][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:49,674][root][INFO] - Model parameters set
+[2025-09-27 17:27:49,675][root][INFO] - Model parameters set
+[2025-09-27 17:27:49,675][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:50,150][root][INFO] - Finished training
+[2025-09-27 17:27:50,157][root][INFO] - Starting evaluation
+[2025-09-27 17:27:50,219][root][INFO] - Test loss: 20.420, Accuracy: 0.000
+[2025-09-27 17:27:50,221][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:50,221][root][INFO] - Model parameters set
+[2025-09-27 17:27:50,222][root][INFO] - Model parameters set
+[2025-09-27 17:27:50,222][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:50,681][root][INFO] - Finished training
+[2025-09-27 17:27:50,685][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:50,685][root][INFO] - Model parameters set
+[2025-09-27 17:27:50,686][root][INFO] - Model parameters set
+[2025-09-27 17:27:50,686][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:51,188][root][INFO] - Finished training
+[2025-09-27 17:27:51,192][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:51,193][root][INFO] - Model parameters set
+[2025-09-27 17:27:51,193][root][INFO] - Model parameters set
+[2025-09-27 17:27:51,193][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:51,677][root][INFO] - Finished training
+[2025-09-27 17:27:51,681][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:51,681][root][INFO] - Model parameters set
+[2025-09-27 17:27:51,682][root][INFO] - Model parameters set
+[2025-09-27 17:27:51,682][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:52,180][root][INFO] - Finished training
+[2025-09-27 17:27:52,183][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:52,184][root][INFO] - Model parameters set
+[2025-09-27 17:27:52,184][root][INFO] - Model parameters set
+[2025-09-27 17:27:52,185][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:52,674][root][INFO] - Finished training
+[2025-09-27 17:27:52,677][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:52,678][root][INFO] - Model parameters set
+[2025-09-27 17:27:52,678][root][INFO] - Model parameters set
+[2025-09-27 17:27:52,679][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:53,197][root][INFO] - Finished training
+[2025-09-27 17:27:53,203][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:53,203][root][INFO] - Model parameters set
+[2025-09-27 17:27:53,204][root][INFO] - Model parameters set
+[2025-09-27 17:27:53,204][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:53,705][root][INFO] - Finished training
+[2025-09-27 17:27:53,710][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:53,711][root][INFO] - Model parameters set
+[2025-09-27 17:27:53,711][root][INFO] - Model parameters set
+[2025-09-27 17:27:53,711][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:54,244][root][INFO] - Finished training
+[2025-09-27 17:27:54,248][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:54,249][root][INFO] - Model parameters set
+[2025-09-27 17:27:54,249][root][INFO] - Model parameters set
+[2025-09-27 17:27:54,250][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:54,752][root][INFO] - Finished training
+[2025-09-27 17:27:54,756][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:54,756][root][INFO] - Model parameters set
+[2025-09-27 17:27:54,757][root][INFO] - Model parameters set
+[2025-09-27 17:27:54,757][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:55,290][root][INFO] - Finished training
+[2025-09-27 17:27:55,295][root][INFO] - Starting evaluation
+[2025-09-27 17:27:55,357][root][INFO] - Test loss: 20.420, Accuracy: 0.000
+[2025-09-27 17:27:55,358][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:55,359][root][INFO] - Model parameters set
+[2025-09-27 17:27:55,359][root][INFO] - Model parameters set
+[2025-09-27 17:27:55,359][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:55,852][root][INFO] - Finished training
+[2025-09-27 17:27:55,856][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:55,856][root][INFO] - Model parameters set
+[2025-09-27 17:27:55,857][root][INFO] - Model parameters set
+[2025-09-27 17:27:55,857][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:56,420][root][INFO] - Finished training
+[2025-09-27 17:27:56,424][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:56,424][root][INFO] - Model parameters set
+[2025-09-27 17:27:56,425][root][INFO] - Model parameters set
+[2025-09-27 17:27:56,425][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:56,967][root][INFO] - Finished training
+[2025-09-27 17:27:56,971][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:56,971][root][INFO] - Model parameters set
+[2025-09-27 17:27:56,972][root][INFO] - Model parameters set
+[2025-09-27 17:27:56,972][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:57,499][root][INFO] - Finished training
+[2025-09-27 17:27:57,503][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:57,504][root][INFO] - Model parameters set
+[2025-09-27 17:27:57,504][root][INFO] - Model parameters set
+[2025-09-27 17:27:57,504][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:58,005][root][INFO] - Finished training
+[2025-09-27 17:27:58,009][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:58,010][root][INFO] - Model parameters set
+[2025-09-27 17:27:58,011][root][INFO] - Model parameters set
+[2025-09-27 17:27:58,011][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:58,520][root][INFO] - Finished training
+[2025-09-27 17:27:58,526][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:58,526][root][INFO] - Model parameters set
+[2025-09-27 17:27:58,527][root][INFO] - Model parameters set
+[2025-09-27 17:27:58,527][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:59,049][root][INFO] - Finished training
+[2025-09-27 17:27:59,053][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:59,053][root][INFO] - Model parameters set
+[2025-09-27 17:27:59,054][root][INFO] - Model parameters set
+[2025-09-27 17:27:59,054][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:27:59,578][root][INFO] - Finished training
+[2025-09-27 17:27:59,583][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:27:59,583][root][INFO] - Model parameters set
+[2025-09-27 17:27:59,584][root][INFO] - Model parameters set
+[2025-09-27 17:27:59,584][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:00,125][root][INFO] - Finished training
+[2025-09-27 17:28:00,129][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:00,130][root][INFO] - Model parameters set
+[2025-09-27 17:28:00,130][root][INFO] - Model parameters set
+[2025-09-27 17:28:00,130][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:00,647][root][INFO] - Finished training
+[2025-09-27 17:28:00,653][root][INFO] - Starting evaluation
+[2025-09-27 17:28:00,715][root][INFO] - Test loss: 20.420, Accuracy: 0.000
+[2025-09-27 17:28:00,716][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:00,717][root][INFO] - Model parameters set
+[2025-09-27 17:28:00,717][root][INFO] - Model parameters set
+[2025-09-27 17:28:00,717][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:01,213][root][INFO] - Finished training
+[2025-09-27 17:28:01,217][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:01,217][root][INFO] - Model parameters set
+[2025-09-27 17:28:01,218][root][INFO] - Model parameters set
+[2025-09-27 17:28:01,218][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:01,673][root][INFO] - Finished training
+[2025-09-27 17:28:01,677][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:01,677][root][INFO] - Model parameters set
+[2025-09-27 17:28:01,678][root][INFO] - Model parameters set
+[2025-09-27 17:28:01,678][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:02,163][root][INFO] - Finished training
+[2025-09-27 17:28:02,167][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:02,168][root][INFO] - Model parameters set
+[2025-09-27 17:28:02,168][root][INFO] - Model parameters set
+[2025-09-27 17:28:02,168][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:02,637][root][INFO] - Finished training
+[2025-09-27 17:28:02,641][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:02,641][root][INFO] - Model parameters set
+[2025-09-27 17:28:02,642][root][INFO] - Model parameters set
+[2025-09-27 17:28:02,642][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:03,093][root][INFO] - Finished training
+[2025-09-27 17:28:03,096][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:03,097][root][INFO] - Model parameters set
+[2025-09-27 17:28:03,097][root][INFO] - Model parameters set
+[2025-09-27 17:28:03,097][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:03,564][root][INFO] - Finished training
+[2025-09-27 17:28:03,567][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:03,567][root][INFO] - Model parameters set
+[2025-09-27 17:28:03,568][root][INFO] - Model parameters set
+[2025-09-27 17:28:03,568][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:04,027][root][INFO] - Finished training
+[2025-09-27 17:28:04,031][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:04,031][root][INFO] - Model parameters set
+[2025-09-27 17:28:04,032][root][INFO] - Model parameters set
+[2025-09-27 17:28:04,032][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:04,565][root][INFO] - Finished training
+[2025-09-27 17:28:04,570][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:04,572][root][INFO] - Model parameters set
+[2025-09-27 17:28:04,573][root][INFO] - Model parameters set
+[2025-09-27 17:28:04,573][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:05,083][root][INFO] - Finished training
+[2025-09-27 17:28:05,087][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:05,088][root][INFO] - Model parameters set
+[2025-09-27 17:28:05,088][root][INFO] - Model parameters set
+[2025-09-27 17:28:05,088][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:05,565][root][INFO] - Finished training
+[2025-09-27 17:28:05,571][root][INFO] - Starting evaluation
+[2025-09-27 17:28:05,631][root][INFO] - Test loss: 20.420, Accuracy: 0.000
+[2025-09-27 17:28:05,632][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:05,633][root][INFO] - Model parameters set
+[2025-09-27 17:28:05,633][root][INFO] - Model parameters set
+[2025-09-27 17:28:05,634][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:06,091][root][INFO] - Finished training
+[2025-09-27 17:28:06,095][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:06,096][root][INFO] - Model parameters set
+[2025-09-27 17:28:06,096][root][INFO] - Model parameters set
+[2025-09-27 17:28:06,096][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:06,568][root][INFO] - Finished training
+[2025-09-27 17:28:06,572][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:06,572][root][INFO] - Model parameters set
+[2025-09-27 17:28:06,573][root][INFO] - Model parameters set
+[2025-09-27 17:28:06,573][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:07,049][root][INFO] - Finished training
+[2025-09-27 17:28:07,053][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:07,054][root][INFO] - Model parameters set
+[2025-09-27 17:28:07,054][root][INFO] - Model parameters set
+[2025-09-27 17:28:07,054][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:07,518][root][INFO] - Finished training
+[2025-09-27 17:28:07,521][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:07,522][root][INFO] - Model parameters set
+[2025-09-27 17:28:07,522][root][INFO] - Model parameters set
+[2025-09-27 17:28:07,522][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:08,042][root][INFO] - Finished training
+[2025-09-27 17:28:08,048][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:08,049][root][INFO] - Model parameters set
+[2025-09-27 17:28:08,050][root][INFO] - Model parameters set
+[2025-09-27 17:28:08,050][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:08,660][root][INFO] - Finished training
+[2025-09-27 17:28:08,665][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:08,665][root][INFO] - Model parameters set
+[2025-09-27 17:28:08,666][root][INFO] - Model parameters set
+[2025-09-27 17:28:08,666][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:09,160][root][INFO] - Finished training
+[2025-09-27 17:28:09,162][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:09,163][root][INFO] - Model parameters set
+[2025-09-27 17:28:09,163][root][INFO] - Model parameters set
+[2025-09-27 17:28:09,163][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:09,633][root][INFO] - Finished training
+[2025-09-27 17:28:09,636][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:09,637][root][INFO] - Model parameters set
+[2025-09-27 17:28:09,637][root][INFO] - Model parameters set
+[2025-09-27 17:28:09,637][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:10,138][root][INFO] - Finished training
+[2025-09-27 17:28:10,143][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:10,144][root][INFO] - Model parameters set
+[2025-09-27 17:28:10,144][root][INFO] - Model parameters set
+[2025-09-27 17:28:10,145][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:10,783][root][INFO] - Finished training
+[2025-09-27 17:28:10,789][root][INFO] - Starting evaluation
+[2025-09-27 17:28:10,853][root][INFO] - Test loss: 20.420, Accuracy: 0.000
+[2025-09-27 17:28:10,855][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:10,855][root][INFO] - Model parameters set
+[2025-09-27 17:28:10,856][root][INFO] - Model parameters set
+[2025-09-27 17:28:10,856][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:11,330][root][INFO] - Finished training
+[2025-09-27 17:28:11,333][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:11,333][root][INFO] - Model parameters set
+[2025-09-27 17:28:11,334][root][INFO] - Model parameters set
+[2025-09-27 17:28:11,334][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:11,815][root][INFO] - Finished training
+[2025-09-27 17:28:11,820][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:11,821][root][INFO] - Model parameters set
+[2025-09-27 17:28:11,822][root][INFO] - Model parameters set
+[2025-09-27 17:28:11,822][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:12,301][root][INFO] - Finished training
+[2025-09-27 17:28:12,304][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:12,305][root][INFO] - Model parameters set
+[2025-09-27 17:28:12,305][root][INFO] - Model parameters set
+[2025-09-27 17:28:12,306][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:12,792][root][INFO] - Finished training
+[2025-09-27 17:28:12,796][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:12,797][root][INFO] - Model parameters set
+[2025-09-27 17:28:12,797][root][INFO] - Model parameters set
+[2025-09-27 17:28:12,798][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:13,299][root][INFO] - Finished training
+[2025-09-27 17:28:13,304][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:13,305][root][INFO] - Model parameters set
+[2025-09-27 17:28:13,305][root][INFO] - Model parameters set
+[2025-09-27 17:28:13,306][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:13,793][root][INFO] - Finished training
+[2025-09-27 17:28:13,797][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:13,797][root][INFO] - Model parameters set
+[2025-09-27 17:28:13,798][root][INFO] - Model parameters set
+[2025-09-27 17:28:13,798][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:14,315][root][INFO] - Finished training
+[2025-09-27 17:28:14,319][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:14,320][root][INFO] - Model parameters set
+[2025-09-27 17:28:14,320][root][INFO] - Model parameters set
+[2025-09-27 17:28:14,320][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:14,826][root][INFO] - Finished training
+[2025-09-27 17:28:14,830][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:14,830][root][INFO] - Model parameters set
+[2025-09-27 17:28:14,831][root][INFO] - Model parameters set
+[2025-09-27 17:28:14,831][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:15,334][root][INFO] - Finished training
+[2025-09-27 17:28:15,338][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:15,339][root][INFO] - Model parameters set
+[2025-09-27 17:28:15,339][root][INFO] - Model parameters set
+[2025-09-27 17:28:15,339][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:15,828][root][INFO] - Finished training
+[2025-09-27 17:28:15,833][root][INFO] - Starting evaluation
+[2025-09-27 17:28:15,891][root][INFO] - Test loss: 20.420, Accuracy: 0.000
+[2025-09-27 17:28:15,892][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:15,892][root][INFO] - Model parameters set
+[2025-09-27 17:28:15,892][root][INFO] - Model parameters set
+[2025-09-27 17:28:15,892][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:16,392][root][INFO] - Finished training
+[2025-09-27 17:28:16,395][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:16,395][root][INFO] - Model parameters set
+[2025-09-27 17:28:16,396][root][INFO] - Model parameters set
+[2025-09-27 17:28:16,396][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:16,863][root][INFO] - Finished training
+[2025-09-27 17:28:16,867][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:16,868][root][INFO] - Model parameters set
+[2025-09-27 17:28:16,868][root][INFO] - Model parameters set
+[2025-09-27 17:28:16,869][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:17,355][root][INFO] - Finished training
+[2025-09-27 17:28:17,362][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:17,362][root][INFO] - Model parameters set
+[2025-09-27 17:28:17,363][root][INFO] - Model parameters set
+[2025-09-27 17:28:17,363][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:17,836][root][INFO] - Finished training
+[2025-09-27 17:28:17,840][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:17,841][root][INFO] - Model parameters set
+[2025-09-27 17:28:17,841][root][INFO] - Model parameters set
+[2025-09-27 17:28:17,841][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:18,320][root][INFO] - Finished training
+[2025-09-27 17:28:18,324][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:18,324][root][INFO] - Model parameters set
+[2025-09-27 17:28:18,325][root][INFO] - Model parameters set
+[2025-09-27 17:28:18,325][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:18,794][root][INFO] - Finished training
+[2025-09-27 17:28:18,797][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:18,798][root][INFO] - Model parameters set
+[2025-09-27 17:28:18,798][root][INFO] - Model parameters set
+[2025-09-27 17:28:18,799][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:19,278][root][INFO] - Finished training
+[2025-09-27 17:28:19,281][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:19,282][root][INFO] - Model parameters set
+[2025-09-27 17:28:19,282][root][INFO] - Model parameters set
+[2025-09-27 17:28:19,282][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:19,760][root][INFO] - Finished training
+[2025-09-27 17:28:19,764][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:19,764][root][INFO] - Model parameters set
+[2025-09-27 17:28:19,765][root][INFO] - Model parameters set
+[2025-09-27 17:28:19,765][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:20,261][root][INFO] - Finished training
+[2025-09-27 17:28:20,264][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:20,264][root][INFO] - Model parameters set
+[2025-09-27 17:28:20,265][root][INFO] - Model parameters set
+[2025-09-27 17:28:20,265][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:20,741][root][INFO] - Finished training
+[2025-09-27 17:28:20,746][root][INFO] - Starting evaluation
+[2025-09-27 17:28:20,804][root][INFO] - Test loss: 20.420, Accuracy: 0.000
+[2025-09-27 17:28:20,805][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:20,806][root][INFO] - Model parameters set
+[2025-09-27 17:28:20,806][root][INFO] - Model parameters set
+[2025-09-27 17:28:20,806][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:21,332][root][INFO] - Finished training
+[2025-09-27 17:28:21,337][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:21,337][root][INFO] - Model parameters set
+[2025-09-27 17:28:21,338][root][INFO] - Model parameters set
+[2025-09-27 17:28:21,338][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:21,836][root][INFO] - Finished training
+[2025-09-27 17:28:21,839][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:21,840][root][INFO] - Model parameters set
+[2025-09-27 17:28:21,841][root][INFO] - Model parameters set
+[2025-09-27 17:28:21,841][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:22,337][root][INFO] - Finished training
+[2025-09-27 17:28:22,343][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:22,344][root][INFO] - Model parameters set
+[2025-09-27 17:28:22,344][root][INFO] - Model parameters set
+[2025-09-27 17:28:22,345][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:22,932][root][INFO] - Finished training
+[2025-09-27 17:28:22,937][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:22,937][root][INFO] - Model parameters set
+[2025-09-27 17:28:22,938][root][INFO] - Model parameters set
+[2025-09-27 17:28:22,938][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:23,458][root][INFO] - Finished training
+[2025-09-27 17:28:23,462][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:23,462][root][INFO] - Model parameters set
+[2025-09-27 17:28:23,463][root][INFO] - Model parameters set
+[2025-09-27 17:28:23,463][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:23,960][root][INFO] - Finished training
+[2025-09-27 17:28:23,965][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:23,965][root][INFO] - Model parameters set
+[2025-09-27 17:28:23,966][root][INFO] - Model parameters set
+[2025-09-27 17:28:23,966][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:24,449][root][INFO] - Finished training
+[2025-09-27 17:28:24,453][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:24,454][root][INFO] - Model parameters set
+[2025-09-27 17:28:24,456][root][INFO] - Model parameters set
+[2025-09-27 17:28:24,457][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:25,088][root][INFO] - Finished training
+[2025-09-27 17:28:25,092][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:25,093][root][INFO] - Model parameters set
+[2025-09-27 17:28:25,094][root][INFO] - Model parameters set
+[2025-09-27 17:28:25,094][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:25,663][root][INFO] - Finished training
+[2025-09-27 17:28:25,670][root][INFO] - FlowerClient initialized with device cpu
+[2025-09-27 17:28:25,671][root][INFO] - Model parameters set
+[2025-09-27 17:28:25,672][root][INFO] - Model parameters set
+[2025-09-27 17:28:25,672][root][INFO] - Training with lr=0.01, momentum=0.9, epochs=1
+[2025-09-27 17:28:26,562][root][INFO] - Finished training
+[2025-09-27 17:28:26,571][root][INFO] - Starting evaluation
+[2025-09-27 17:28:26,667][root][INFO] - Test loss: 20.420, Accuracy: 0.000
